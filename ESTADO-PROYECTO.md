@@ -26,18 +26,35 @@
 
 ## Plan de trabajo (3 skills)
 - **`/chacal`** — ordenar/auditar la propuesta. LISTO. Prioridad: construir el dictamen sobre el constructo "escucha adulta" y la **tensión objetivo↔método** que levantó Review 2.
-- **`/fichaje-plural`** — fichar los 23 `.md` en función del paper. LISTO.
+- **`/fichaje-plural`** — fichar los textos del corpus en función del paper. **COMPLETO** (4 lotes). Ver `salidas/fichas/INDICE.md` (mapa transversal) y abajo.
 - **`/code-to-code`** — desarrollar Resultados con libro de códigos auditable (responde a la opacidad analítica señalada por los revisores). **BLOQUEADO**: faltan transcripciones.
+
+## Fichaje — resultado (cerrado)
+- **18 textos fichados** en `salidas/fichas/` (un `.md` por texto), formato fichaje-plural: verbatim+página, triple asidero (texto/proyecto/interpretación), DIRECTO vs INFERIDO, confianza, dictamen de aplicabilidad.
+- **3 descartados** (clúster "tiempo escolar": Leiva-Guerrero, Cortés, Caamaño-Vega) — ver M-05.
+- **Martinic 2015 EN RESERVA** para L3 (ilustración empírica del reparto adultocéntrico de voz/tiempo en el aula) — ver M-05.
+- **Cristalización:** Tracy (2010) y Ellingson (2009) con anclaje verbatim en `insumos/referencias-cristalizacion.md` (no se hizo ficha profunda por decisión del autor). Fundamenta la validez del paper (M-03, M-06).
+- **Hallazgo clave:** `salidas/fichas/Yanez-Urbina-et-al-2025.md` es el paper PROPIO del autor y el MISMO caso (IA 2018, suroriente Santiago): la "cara estudiantil" de esta "cara adulta". Resuelve el comentario del doc "Figueroa y Muñoz 2014" (cita correcta: Figueroa-Céspedes y Muñoz, 2015).
+
+## Foco de la PRÓXIMA sesión (handoff)
+El fichaje y los insumos teórico-metodológicos están listos. La próxima sesión debería retomar **la escritura del paper sobre el doc en vivo**, en este orden:
+1. **Reescribir Metodología en clave de cristalización** (M-03/M-06): sustituir la lógica de triangulación; fundamentar parcialidad/multiplicidad (voces + temporalidades 2018–2026) como virtud. Insumo listo: `insumos/referencias-cristalizacion.md`.
+2. **Resolver los 12 comentarios del doc** (incluida la cita Figueroa-Céspedes y Muñoz, 2015, ya resuelta en ficha).
+3. **Corregir las 2 frases cortadas** en Metodología.
+4. **Completar Abstract/Keywords y Discusión/Conclusiones**, apoyándose en las fichas.
+5. `/code-to-code` para Resultados **solo cuando existan las transcripciones** (sigue bloqueado).
 
 ---
 
 ## TRABAJOS PENDIENTES (connotados)
+- [x] **Fichaje del corpus** (4 lotes) — COMPLETO. Ver `salidas/fichas/INDICE.md`.
+- [x] **Anclar cristalización** (Tracy 2010 / Ellingson 2009) — COMPLETO en `insumos/referencias-cristalizacion.md`.
 - [ ] **Transcribir las entrevistas** (confirmado por el autor el 2026-12-13: aún falta). Sin transcripciones no corre `/code-to-code`. Posible delegación a colegas (según comentario en el doc: transcripción, entrevistas a Tricia y Juan David, notas de campo).
-- [ ] Reencuadrar objetivo o fundamentar acceso vía relato adulto (Review 2).
+- [ ] Reencuadrar objetivo o fundamentar acceso vía relato adulto (Review 2) — usar cristalización.
 - [ ] Fundamentar foco en posición adulta y no en interacción estudiante–docente (Review 2).
 - [ ] Hacer auditable el paso dato → 5 categorías (Reviews 1 y 2) vía libro de códigos.
-- [ ] Profundizar voz estudiantil con citas más directas (Review 1).
+- [ ] Profundizar voz estudiantil con citas más directas (Review 1) — insumo: Yáñez-Urbina et al. 2025 (mismo caso).
 - [ ] Robustecer implicancias para políticas / "Evidencias al Aula" (Review 1).
 - [ ] Completar Resumen/Abstract/Keywords y Discusión/Conclusiones.
-- [ ] Resolver 12 comentarios del doc (actualizar referencias, Rogoff, perezhivanie, sutura, etc.).
+- [ ] Resolver 12 comentarios del doc (actualizar referencias, Rogoff, perezhivanie, sutura, etc.; cita Figueroa-Céspedes y Muñoz 2015 ya resuelta).
 - [ ] Corregir dos frases cortadas en Metodología ("La asistencia promedió…" / "…relacionados con la").
