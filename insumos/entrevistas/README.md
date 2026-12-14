@@ -8,7 +8,7 @@ captura la participación estudiantil.
 | Archivo | Participante | Género voz | Diarizada | Riesgo | Nota |
 |---|---|---|---|---|---|
 | `P-director.docx` | Director | M | **Sí** (E:/P:, auditada contra oído humano) | — | Patrón oro. No pasa por AI Studio. |
-| `P-mafalda.docx` | Mafalda | F | No | estándar | — |
+| `P-mafalda.docx` | Mafalda | F | **Sí** (AI Studio) → **AUDITADA** | estándar | labels con nombre; crudo muy pobre |
 | `P-orientadora.docx` | Orientadora | F | **Sí** (AI Studio) → **AUDITADA** | estándar | "tía Jimita/Jimena" |
 | `P-profjefe-I.docx` | Profesor Jefe (sesión I) | M | No | **ALTO** | grabada en clases: voces de estudiantes |
 | `P-profjefe-II.docx` | Profesor Jefe (sesión II) | M | No | **ALTO** | grabada en clases: voces de estudiantes |

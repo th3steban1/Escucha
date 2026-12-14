@@ -12,6 +12,8 @@ Regla: nunca registrar como entidad CONFIRMADA un nombre que solo aparece en la 
 | del hijo de PC | Yo Elijo Mi PC | beca estatal de computador | Orientadora |
 | en la acción de previene | SENDA Previene | programa de prevención | Orientadora (¿?) |
 | llorette | Yorlet | estudiante | Orientadora |
+| respicentes | reticentes / reacios (¿?) | AI Studio dejó un no-vocablo | Mafalda [00:43] |
+| vino con su escuela | vino con sus espuelas (cueca, ¿?) | corrección plausible desde audio | Mafalda [24:55] |
 
 ## Entidades
 | Entidad | Tipo | Estado | Entrevista |
@@ -27,7 +29,9 @@ Regla: nunca registrar como entidad CONFIRMADA un nombre que solo aparece en la 
 | Lluvia / Lluvince | estudiante | **(¿?)** — nombre + "riesgo de embarazo" solo en rectificada [33:13] | Orientadora |
 | Dani | estudiante | **(¿?)** — "habló primero" solo en rectificada [04:49]; crudo dice Alex | Orientadora |
 | Alex | estudiante | confirmado (en crudo) | Orientadora |
-| Eleazar | estudiante | confirmado | Orientadora |
+| Eleazar / Eliezer | estudiante | **(¿?)** — grafía inconsistente entre entrevistas | Orientadora, Mafalda |
+| Baltierra | estudiante (baila cueca) | confirmado (en crudo) | Mafalda |
+| Christopher | profesor 2º ciclo | confirmado | Director, Orientadora, Mafalda |
 | Pato / Pati / Pablo (centro de alumnos) | adulto | **(¿?)** — grafía inconsistente | Orientadora |
 | Carmen Gloria | adulta (colega) | **(¿?)** — no está en el crudo | Orientadora |
 | Martina (tía) | profesora de primero | confirmado | Orientadora |
@@ -50,6 +54,7 @@ quedai/estai/podís/vos · weón (si aparece) · harto
 | Fecha | Entrevista | Entrevistador | Riesgo | Turnos | Hallazgos (crítico/otros) | Pendiente audio |
 |---|---|---|---|---|---|---|
 | 2026-12-14 | Orientadora | Esteban | estándar (F vs M) | 281 | 4 críticos (entidades/contenido sensible añadido) + 9 menores | Sarai, Antonia, Lluvince, Dani, empapada/entrampada, dolor/abandono, Pato/Pablo, Carmen Gloria, Violeta/Yorlet, Socrative |
+| 2026-12-14 | Mafalda | Esteban | estándar (F vs M) | 406 (203/203) | 0 críticos; diarización impecable; ~9 menores de fidelidad | respicentes→reticentes, Alex(¿), Eliezer/Eleazar, Yorlet(¿), escuela/espuelas, 45 min, CRA, pyme |
 
 ### Nota de método (Orientadora)
 En esta auditoría el **crudo de PinPoint está muy garbled** y la versión de AI Studio (hecha con el
