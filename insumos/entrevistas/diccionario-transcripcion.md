@@ -58,6 +58,7 @@ quedai/estai/podís/vos · weón (si aparece) · harto
 | 2026-12-14 | Orientadora | Esteban | estándar (F vs M) | 281 | 4 críticos (entidades/contenido sensible añadido) + 9 menores | Sarai, Antonia, Lluvince, Dani, empapada/entrampada, dolor/abandono, Pato/Pablo, Carmen Gloria, Violeta/Yorlet, Socrative |
 | 2026-12-14 | Mafalda | Esteban | estándar (F vs M) | 406 (203/203) | 0 críticos; diarización impecable; ~9 menores de fidelidad | respicentes→reticentes, Alex(¿), Eliezer/Eleazar, Yorlet(¿), escuela/espuelas, 45 min, CRA, pyme |
 | 2026-12-14 | Docente Convivencia | Esteban | ALTO (M vs M) | 486 (231/239) | 1 crítico (nombre real del participante) + ~6 menores | Luis Mansilla(anonimizar), Jonathan/Martín, panel→PADEM, cuadro→educadora, tigres→chiquillos, magnetofónicamente, magiar |
+| 2026-12-14 | Profesor Jefe I | Esteban | ALTO (M vs M + voces de estudiantes) | 441 (P220/E152/OTRO69) | 0 crítico; diarización impecable; 3 nombres de estudiantes a anonimizar + 2 fonéticos. SIN crudo PinPoint | Hugo/Bastián/Martín(anonimizar), becrón(¿?), aportillando→apuntalando(¿), «sin nombre» on-record [69:30] |
 
 ### Nota de método (Orientadora)
 En esta auditoría el **crudo de PinPoint está muy garbled** y la versión de AI Studio (hecha con el
@@ -66,3 +67,13 @@ audio", no correcciones que reviertan a la rectificada. El riesgo principal dete
 habitual: AI Studio **añade entidades y contenido sensible** (nombres de estudiantes, datos clínicos)
 que el crudo no trae — recuperación legítima desde el audio o invención; no se puede dirimir sin oír.
 Claude no escuchó el audio; árbitro = crudo. Falta la sección `=== CAMBIOS ===` de AI Studio (no vino).
+
+### Nota de método (Profesor Jefe I)
+**No hay crudo de PinPoint** para esta entrevista. El 2º adjunto (rectificada de la colega, sin
+diarizar) NO es árbitro: abre con «¿supiste algo de lo que fue el taller?», pasaje ausente del AI
+Studio P1 (que abre con la experiencia biográfica) → es otro segmento. Fidelidad auditada solo por
+estructura + cotejo parcial. Integridad temporal exacta (69:32 ≈ audio 69:33). Diarización impecable;
+voces de estudiantes del taller bien segregadas como OTRO (69 turnos).
+**Anonimato on-record** [69:30]: P pregunta «Es sin nombre, ¿cierto?», E confirma. Quedan nombres de
+pila de estudiantes a anonimizar: Hugo [04:36], Bastián [34:47], Martín [39:31 y ss.].
+Fonéticos ⟨?⟩ pendientes de audio: «becrón» (×3, material del taller), «aportillando» (¿apuntalando?).
