@@ -59,6 +59,7 @@ quedai/estai/podís/vos · weón (si aparece) · harto
 | 2026-12-14 | Mafalda | Esteban | estándar (F vs M) | 406 (203/203) | 0 críticos; diarización impecable; ~9 menores de fidelidad | respicentes→reticentes, Alex(¿), Eliezer/Eleazar, Yorlet(¿), escuela/espuelas, 45 min, CRA, pyme |
 | 2026-12-14 | Docente Convivencia | Esteban | ALTO (M vs M) | 486 (231/239) | 1 crítico (nombre real del participante) + ~6 menores | Luis Mansilla(anonimizar), Jonathan/Martín, panel→PADEM, cuadro→educadora, tigres→chiquillos, magnetofónicamente, magiar |
 | 2026-12-14 | Profesor Jefe I | Esteban | ALTO (M vs M + voces de estudiantes) | 441 (P220/E152/OTRO69) | 0 crítico; diarización impecable; 3 nombres de estudiantes a anonimizar + 2 fonéticos. SIN crudo PinPoint | Hugo/Bastián/Martín(anonimizar), becrón(¿?), aportillando→apuntalando(¿), «sin nombre» on-record [69:30] |
+| 2026-12-14 | Profesor Jefe II | Esteban | ALTO (M vs M) | 382 (P187/E181/OTRO14) | 0 crítico; reconstrucción de alta calidad (CON crudo); 1 entidad inventada + 2 anonimizar + 1 verificar | La Mirada→la mirada, Pato(anonimizar), Nicole(anonimizar), Pirque(verificar), Cuenca→cueca✓, apero/estribo✓, humillados(fiel) |
 
 ### Nota de método (Orientadora)
 En esta auditoría el **crudo de PinPoint está muy garbled** y la versión de AI Studio (hecha con el
@@ -77,3 +78,13 @@ voces de estudiantes del taller bien segregadas como OTRO (69 turnos).
 **Anonimato on-record** [69:30]: P pregunta «Es sin nombre, ¿cierto?», E confirma. Quedan nombres de
 pila de estudiantes a anonimizar: Hugo [04:36], Bastián [34:47], Martín [39:31 y ss.].
 Fonéticos ⟨?⟩ pendientes de audio: «becrón» (×3, material del taller), «aportillando» (¿apuntalando?).
+
+### Nota de método (Profesor Jefe II)
+**SÍ hay crudo de PinPoint** para esta parte (a diferencia de la I). Reconstrucción de AI Studio de alta
+calidad: corrigió garbles del crudo con acierto — «Cuenca»→«cueca», «piedra/eléctrico»→«apero/estribo»,
+«avanzadores/amasando»→«amansadores/amansando». Integridad temporal exacta (55:10 ≈ audio 55:11).
+Diarización impecable; 0 misatribución E/P pese a ser dos varones y crudo muy garbled.
+Único error de correctness: «La Mirada» (mayúscula inventada; era «la mirada» de la inclusión).
+Anonimizar: «Pato» [44:45] (otro entrevistado), «Nicole» [31:16] (tallerista danza). Verificar audio:
+«Pirque» [12:08] (no explícito en crudo, pero San Juan y El Principal son de Pirque). Dato sensible y
+FIEL: «humillados de parte del profesorado» [01:40] (está en el crudo).
