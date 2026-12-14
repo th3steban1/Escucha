@@ -2,6 +2,22 @@
 
 Memoria metacognitiva append-only: decisiones, giros y reflexiones del equipo, en la voz del usuario. Entradas de la más reciente a la más antigua. No se reescriben; una decisión que cambia se registra como entrada nueva que enlaza a la anterior.
 
+### M-03 · Resolver la validez por cristalización (Tracy; Ellingson), no por triangulación — 2026-12-14
+- **Disparador:** iteración del usuario / decisión acordada (a propósito del reparto perezhivanie–Goffman)
+- **Qué se decidió:** la resolución metodológica del artículo **no** se hace por triangulación (como se pretendía antes), sino por **cristalización, vía Tracy y Ellingson**. Es lo que hace cuajar el valor científico tanto de la propuesta conceptual como de la indagación empírica.
+- **Alternativas consideradas:** triangulación como lógica resolutiva —descartada: buscaría convergencia hacia una verdad única, incompatible con el carácter plural y multitemporal del caso.
+- **Reflexión en voz alta:** dado que el caso es longitudinal y de capas temporales (datos 2018–2019, revisión en 2025, últimos intercambios en 2026), con un marco reconstruido durante años y atravesado por las transiciones del caso chileno (estallido social 2019, pandemia y post-pandemia, la deliberación por la renovación constitucional frustrada, cambios de gobierno de naturaleza distinta) y por la maduración de las líneas de investigación de los propios investigadores, la cristalización —que asume la parcialidad y la multiplicidad como virtud y no como defecto— calza mejor que la triangulación. Responde de frente a la crítica de Review 2 sobre cómo se accede a las categorías y sobre el "sesgo".
+- **Estado:** cerrado (decisión). Abre tarea: fichar y anclar a Tracy y Ellingson (no están en la carpeta; Ellingson, probable grafía correcta de "Elligson") y reescribir Metodología en clave de cristalización.
+- **Enlaces:** revisa M-02; insumos/congreso/observaciones-revisores.md (Review 2)
+
+### M-02 · Reparto perezhivanie/Goffman; el sesgo como puerta de entrada — 2026-12-14
+- **Disparador:** decisión acordada tras auditoría /chacal del par perezhivanie + frames de Goffman
+- **Qué se decidió:** aceptar el reparto de funciones — **perezhivanie funda** el acceso (reanclado al sentido de Smirnova 2024: perezhivanie-reflexión, no "experiencia vivida = reflexión ideal"; reubicado de la cartografía a Metodología y desarrollado) y **Goffman problematiza** (delimitado a nombrar los marcos/sesgo adultos, sin soldarlo como cita con Wertsch).
+- **Alternativas consideradas:** que Goffman también fundara el acceso —descartado: el mismo dispositivo que explica el sesgo no puede avalar la validez; que perezhivanie no cargara sola —se mantiene como fundamento principal.
+- **Reflexión en voz alta:** el usuario asume el "sesgo" no como defecto a tapar sino como **puerta de entrada**: el núcleo de reflexión es, precisamente, el sesgo del adulto. Perezhivanie habilita una reflexión incluso alejada en el tiempo, nutrida por el marco reconstruido durante años y por las transiciones del caso chileno; Goffman nombra los marcos desde los que ese adulto interpreta y narra. (El desarrollo de esta temporalidad y de la lógica de validez se cierra en M-03.)
+- **Estado:** cerrado
+- **Enlaces:** /chacal (skill); revisa M-01 y M-03
+
 ### M-01 · Reanclar "escucha adulta": objeto + fundamentación del relato retrospectivo — 2026-12-13
 - **Disparador:** decisión acordada tras auditoría /chacal (veredicto: reanclar, no cortar)
 - **Qué se decidió:** mantener "escucha adulta" como objeto del estudio y fundamentar explícitamente el relato adulto retrospectivo como vía legítima de acceso (apoyo en perezhivanie —Smirnova 2024— y frames/Goffman del Marco 1), reencuadrando el objeto hacia los "sentidos/marcos sobre la escucha adulta" de los adultos protagonistas, y declarando como límite la ausencia de análisis de interacciones estudiante–docente.
