@@ -2,6 +2,14 @@
 
 Memoria metacognitiva append-only: decisiones, giros y reflexiones del equipo, en la voz del usuario. Entradas de la más reciente a la más antigua. No se reescriben; una decisión que cambia se registra como entrada nueva que enlaza a la anterior.
 
+### M-09 · "Escucha-vigilancia" queda aparcada en C1, connotada como posible código emergente — 2026-12-14
+- **Disparador:** pausa de auditoría 1 de code-to-code (Director, Frame 1). El tramo "como director uno tiene ojo y oídos en todas partes" no cabía limpio en las 5 categorías y se propuso como emergente.
+- **Qué se decidió:** por el momento **codificarlo en C1**, pero **dejar connotada su calidad de posible código emergente** ("escucha-vigilancia") para el caso de que **sature con otros códigos de la misma naturaleza** intra-entrevista y/o entre participantes. No se abre al libro todavía.
+- **Alternativas consideradas:** abrir ya el emergente en el libro —pospuesto hasta ver saturación; forzarlo sin registro —descartado (se connota).
+- **Reflexión en voz alta:** el usuario no quiere inflar el libro con un código de una sola aparición, pero tampoco perder la pista de una forma de escucha distinta (la escucha como ojo/oído omnipresente del adulto, que además "a veces escucha pero no actúa"); si reaparece en varios adultos, pasa a ser emergente propio.
+- **Estado:** abierto (criterio de vigilancia; se cierra si satura → se promueve, o si no → se queda en C1).
+- **Enlaces:** salidas/libro-codificacion/libro-codificacion-v1.md; salidas/codificacion/codificacion-Director.csv (fila P1)
+
 ### M-08 · Transcripciones canónicas = las Definitivas del Drive; el cambio de título rehízo la definición operacional y los rótulos — 2026-12-14
 - **Disparador:** respuesta del usuario tras unificar las dos ramas, resolviendo los dos puntos que habían quedado abiertos (canonicidad de transcripciones y el "por confirmar" de M-07).
 - **Qué se decidió / connotó:** (1) las transcripciones **canónicas son las "Definitivas" del Drive** (subcarpeta "Transcripciones Entrevista"): "pasaron de estar auditadas a ser revisadas por mi persona". Las **AUDITADAS del repo quedan como etapa previa**, no como el dato final a codificar. (2) Cierra el "por confirmar" de M-07: el **cambio de título NO fue solo de modo de reporte** — "transformó la definición operacional como también los rótulos" de las categorías. Es decir, se reformulan tanto la definición operacional como los nombres mismos de las categorías, no solo cómo se relatan.
