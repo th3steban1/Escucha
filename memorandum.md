@@ -2,6 +2,22 @@
 
 Memoria metacognitiva append-only: decisiones, giros y reflexiones del equipo, en la voz del usuario. Entradas de la más reciente a la más antigua. No se reescriben; una decisión que cambia se registra como entrada nueva que enlaza a la anterior.
 
+### M-06 · La cristalización es el fondo metodológico, no un adorno — 2026-12-14
+- **Disparador:** iteración del usuario tras el cierre del Lote 2 (a propósito de que Yáñez et al. 2025 y Jiménez & Valdés 2022 resolvían su rigor por triangulación)
+- **Qué se decidió:** confirmar y profundizar M-03 — en este estudio **la cristalización es mucho más importante que la triangulación**. No es una preferencia de estilo: es lo que sostiene el escrito.
+- **Alternativas consideradas:** resolver por triangulación (como las piezas previas del propio equipo) —descartada de nuevo, ahora con el argumento afilado.
+- **Reflexión en voz alta:** el usuario lo dice sin suavizar — de lo contrario "el escrito sería un cúmulo de sesgos sin fondo"; es **la cristalización la que le da el valor metodológico y empírico de una década de estudios en la materia**. O sea: lo que convierte el autorreporte adulto y sus sesgos en conocimiento con respaldo no es hacerlos converger (triangular), sino cristalizarlos a través de capas, tiempos y marcos acumulados.
+- **Estado:** cerrado (refuerza y no reemplaza M-03); mantiene abierta la tarea de fichar/anclar Tracy y Ellingson y reescribir Metodología en clave de cristalización.
+- **Enlaces:** revisa M-03 y M-02; fichas Yanez-Urbina-et-al-2025.md y Jimenez-Valdes-2022.md (ambas usan triangulación)
+
+### M-05 · Descartar el clúster "tiempo escolar"; salvar Martinic como ilustración empírica del reparto adultocéntrico de la voz — 2026-12-14
+- **Disparador:** auditoría de triaje del Lote 2 (4 textos ajenos a la línea escucha/voz/adultocentrismo)
+- **Qué se decidió:** **descartar** del fichaje el clúster de tiempo escolar / teorías subjetivas docentes — **Leiva-Guerrero (2024), Cortés et al. (2024) y Caamaño-Vega et al. (2023)** quedan fuera. **Martinic (2015)** se mantiene solo como **posible ilustración empírica menor para L3**, no como referente a fichar en profundidad.
+- **Alternativas consideradas:** fichar los cuatro —descartada (no pertenecen a esta línea; parecen de otro proyecto); descartar los cuatro sin excepción —matizada por el caso de Martinic.
+- **Reflexión en voz alta:** el usuario aclara por qué, en su momento, había sumado estos textos: fue **especialmente por Martinic**, porque ahí puede verse **de manera empírica que el reparto de la voz en el aula es de origen adultocentrista** — el modo en que se distribuye el tiempo/la palabra en la clase es, de fondo, adultocéntrico. Por esa línea, Martinic podría entrar como evidencia lateral del adultocentrismo en el aula (L3), aunque su tema explícito (jornada escolar) no sea el del paper.
+- **Estado:** cerrado (decisión); Martinic queda "en reserva" para L3 si la Discusión necesita el apoyo empírico; los otros tres, fuera.
+- **Enlaces:** salidas/fichas/INDICE.md (hallazgo de triaje)
+
 ### M-04 · Escribir en la voz del autor; perfil retórico capturado — 2026-12-14
 - **Disparador:** pedido explícito del usuario durante el fichaje
 - **Qué se decidió:** criterio permanente — las reescrituras conservan la voz del autor, no la aplanan a prosa genérica de IA. Se capturó un **perfil de movidas retóricas** en `salidas/estilo/perfil-voz-autor.md`, anclado con verbatim del doc en vivo.

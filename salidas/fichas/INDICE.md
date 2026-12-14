@@ -52,12 +52,29 @@ Lentes deductivas:
 - **Adultocentrismo (L3):** Jiménez & Valdés (Duarte/Gaitán/Voltarelli) refuerza a Wall.
 - **Parsimonia:** García-Rubio solapa con Morentin (elegir uno); no apilar Yáñez/Jiménez/Vergara/Gascón-Godoy para lo mismo; dosificar la autocita de Yáñez.
 
-### Hallazgo de triaje (consignado para auditoría)
-Clúster de 4 textos sobre **tiempo escolar / teorías subjetivas docentes** — Martinic (2015), Leiva-Guerrero (2024), Cortés et al. (2024), Caamaño-Vega et al. (2023) — **probable NO APORTA** a la línea escucha/voz/adultocentrismo de este paper (parecen de otro proyecto). No fichados en profundidad; pendiente de confirmación del autor.
+### Decisión de corpus (auditada — M-05)
+Clúster "tiempo escolar / teorías subjetivas docentes": **DESCARTADOS** — Leiva-Guerrero (2024), Cortés et al. (2024), Caamaño-Vega et al. (2023). **Martinic (2015): EN RESERVA para L3** como posible ilustración empírica de que el reparto de la voz/el tiempo en el aula es de origen adultocéntrico (entra solo si la Discusión lo necesita; no se ficha en profundidad por ahora).
 
 ---
 
-## Lotes siguientes (pendientes)
-- **Lote 3 — Escucha ampliada (L1):** Zanoni et al. (2019) *escucha afinada/sesgo* ⭐, Frías et al. (2023), Costa et al. (2023) *voz/escucha-acontecimiento*. (Zanoni ancla "sesgo como puerta de entrada", M-02.)
-- **Lote 4 — Adultocentrismo + método/contexto (L3/L4):** Yáñez ya hecho; Ramírez (2020), Conejeros-Solar (2026), San Martín et al. (2020), Pinnow & Zangori (2024). + cristalización pendiente (Tracy 2010; Ellingson 2009) para Metodología.
-- **Descarte probable (confirmar):** Martinic, Leiva-Guerrero, Cortés, Caamaño-Vega (tiempo escolar).
+## Lote 3 — Escucha ampliada (L1) (3/3 ✅)
+
+| # | Ficha | Dictamen | Rinde en | Nota clave |
+|---|-------|----------|----------|------------|
+| 12 | `Zanoni-et-al-2019.md` | **ALTO** | L1/L3 | **"Escucha afinada/sesgada"** = ancla conceptual del "sesgo como puerta de entrada" (M-02). Ojo: su "sesgo" (filosófico) ≠ el "sesgo" metodológico de Review 2 |
+| 13 | `Frias-et-al-2023.md` | MEDIO | L1/L3 | "Momentos críticos" (Haynes & Murris); la escucha que deja al adulto "sem voz". Mismo proyecto que Costa → parsimonia |
+| 14 | `Costa-et-al-2023.md` | **ALTO** (preferente P4wC) | L1/L3/L2 | **Desplaza el foco de la voz a la escucha adulta** ("lo que se posterga es nuestra escucha, no la voz") + adultismo de Rollo + "voz no basta" (Lundy) |
+
+### Mapa transversal del Lote 3
+- **Giro del objeto (voz→escucha adulta):** Costa lo funda explícitamente; es el movimiento mismo del paper y de M-01.
+- **Sesgo como puerta de entrada (M-02):** Zanoni ("escucha afinada") es el ancla conceptual; distinguir su "sesgo" del metodológico (Review 2 / cristalización).
+- **Adultismo epistémico (L3):** Costa (Rollo) + Frías (estatuto epistémico) refuerzan a Wall.
+- **⚠ Parsimonia del clúster P4wC:** Zanoni + Frías + Costa + Nikolidaki orbitan la escucha filosófica. **Recomendación:** Costa como referente principal + Zanoni por el *sesgo/afinamiento*; Frías y Nikolidaki solo por su aporte puntual, sin apilar cuatro citas para lo mismo.
+
+---
+
+## Lote 4 — pendiente (adultocentrismo + método/contexto, L3/L4)
+- Yáñez ya hecho (Lote 2). Pendientes: Ramírez (2020), Conejeros-Solar (2026), San Martín et al. (2020), Pinnow & Zangori (2024).
+- + cristalización para Metodología: fichar/anclar Tracy (2010) y Ellingson (2009) (no están en la carpeta).
+- + Martinic (2015) **en reserva** (L3): ilustración empírica del reparto adultocéntrico de la voz/tiempo en el aula.
+- **Descartados (M-05):** Leiva-Guerrero, Cortés, Caamaño-Vega (tiempo escolar).
