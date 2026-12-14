@@ -2,6 +2,15 @@
 
 Memoria metacognitiva append-only: decisiones, giros y reflexiones del equipo, en la voz del usuario. Entradas de la más reciente a la más antigua. No se reescriben; una decisión que cambia se registra como entrada nueva que enlaza a la anterior.
 
+### M-10 · Criterio de codificación: extender la cita a la perícopa para dirimir la categoría — 2026-12-14
+- **Disparador:** pausa de auditoría 2 de code-to-code; el tramo L213 dudaba entre C4 y C2.
+- **Qué se decidió:** cuando un tramo quede entre dos categorías, **dirimir extendiendo un poco más la cita** hasta capturar el **contexto temático y retórico de la perícopa**, y recién ahí asignar la categoría. La categoría la fija el sentido de la perícopa, no la frase mínima que calza con un rótulo.
+- **Caso que lo fijó:** L213 pasó de C4 a **C2** al extender la cita ("Me siento confiado… porque me escuchan… porque hemos personalizado las estrategias"): el eje es la escucha recíproca ligada a la personalización, y la confianza es su efecto, no la categoría.
+- **Alternativas consideradas:** codificar por la frase mínima que calza con un rótulo —descartada (sobre-recorta y puede errar la categoría).
+- **Reflexión en voz alta:** el usuario pide leer la perícopa completa (tema + retórica) antes de clasificar; es coherente con el principio code-to-code de "sentido en contexto, no palabras sueltas".
+- **Estado:** cerrado (criterio permanente de codificación para este proyecto).
+- **Enlaces:** salidas/codificacion/codificacion-Director.csv (fila L213); salidas/libro-codificacion/libro-codificacion-v1.md
+
 ### M-09 · "Escucha-vigilancia" queda aparcada en C1, connotada como posible código emergente — 2026-12-14
 - **Disparador:** pausa de auditoría 1 de code-to-code (Director, Frame 1). El tramo "como director uno tiene ojo y oídos en todas partes" no cabía limpio en las 5 categorías y se propuso como emergente.
 - **Qué se decidió:** por el momento **codificarlo en C1**, pero **dejar connotada su calidad de posible código emergente** ("escucha-vigilancia") para el caso de que **sature con otros códigos de la misma naturaleza** intra-entrevista y/o entre participantes. No se abre al libro todavía.
