@@ -1,0 +1,60 @@
+# Diccionario de transcripción — proyecto Escucha
+
+Acumulativo entre auditorías. Se consulta al INICIO de cada auditoría nueva y se actualiza al FINAL.
+Regla: nunca registrar como entidad CONFIRMADA un nombre que solo aparece en la versión rectificada
+(AI Studio); marcarlo "(¿?)" hasta verificar con audio.
+
+## Correcciones fonéticas / garbles del transcriptor (PinPoint)
+| PinPoint escribe | Corrección | Contexto | Entrevista |
+|---|---|---|---|
+| loqueño / loqueñino / lo caña / lo que niño / lo dañino / lo canino | lo cañino / Lo Cañas | gentilicio del colegio | Prof. Jefe |
+| cefán | CESFAM | salud pública | Orientadora |
+| del hijo de PC | Yo Elijo Mi PC | beca estatal de computador | Orientadora |
+| en la acción de previene | SENDA Previene | programa de prevención | Orientadora (¿?) |
+| llorette | Yorlet | estudiante | Orientadora |
+
+## Entidades
+| Entidad | Tipo | Estado | Entrevista |
+|---|---|---|---|
+| Colegio Lo Cañas | establecimiento | confirmado | todas |
+| Respeto / Esfuerzo / Honestidad | valores del colegio | confirmado | Director |
+| Rita Bustos | profesora (1er ciclo) | confirmado | Director |
+| Christopher (Cristopher) | profesor (2º ciclo) | confirmado; vigilar grafía | Director, Orientadora |
+| tía Jimita / Jimena | orientadora (entrevistada) | confirmado | Mafalda, Orientadora |
+| Yorlet | estudiante | confirmado | Director(¿), Orientadora |
+| Sarai | estudiante | **(¿?)** — relato clínico solo en rectificada [08:28] | Orientadora; mencionada por Director |
+| Antonia | estudiante | **(¿?)** — nombre + "3 intentos de suicidio" solo en rectificada [32:10] | Orientadora |
+| Lluvia / Lluvince | estudiante | **(¿?)** — nombre + "riesgo de embarazo" solo en rectificada [33:13] | Orientadora |
+| Dani | estudiante | **(¿?)** — "habló primero" solo en rectificada [04:49]; crudo dice Alex | Orientadora |
+| Alex | estudiante | confirmado (en crudo) | Orientadora |
+| Eleazar | estudiante | confirmado | Orientadora |
+| Pato / Pati / Pablo (centro de alumnos) | adulto | **(¿?)** — grafía inconsistente | Orientadora |
+| Carmen Gloria | adulta (colega) | **(¿?)** — no está en el crudo | Orientadora |
+| Martina (tía) | profesora de primero | confirmado | Orientadora |
+| CAPS | dispositivo de salud mental | confirmado | Orientadora |
+| Paz Ciudadana / Paz Educa, ATE, PEI, SIMCE | programas/siglas | confirmado | Director |
+| Socrative | app de aula (¿"Sócrates"?) | **(¿?)** | Orientadora |
+
+## Opuestos semánticos / cambios de sentido a verificar
+| Crudo (PinPoint) | Rectificada (AI Studio) | Estado | Entrevista |
+|---|---|---|---|
+| me quedé EMPAPADA | me quedé ENTRAMPADA | pendiente audio | Orientadora [05:26] |
+| con mucho DOLOR | con mucho ABANDONO | pendiente audio | Orientadora [32:10] |
+| sentirse ESCUCHADO (Alex) | sentirse ESCUCHADA (Dani) | pendiente audio | Orientadora [04:54] |
+
+## Modismos / coloquialismos que NO se corrigen (chilenismos, dato)
+po · cachai · ¿te fijas? · ¿me entendís/entiendes? · pucha · fome · cabros/chiquillos · al tiro ·
+quedai/estai/podís/vos · weón (si aparece) · harto
+
+## Registro de auditorías
+| Fecha | Entrevista | Entrevistador | Riesgo | Turnos | Hallazgos (crítico/otros) | Pendiente audio |
+|---|---|---|---|---|---|---|
+| 2026-12-14 | Orientadora | Esteban | estándar (F vs M) | 281 | 4 críticos (entidades/contenido sensible añadido) + 9 menores | Sarai, Antonia, Lluvince, Dani, empapada/entrampada, dolor/abandono, Pato/Pablo, Carmen Gloria, Violeta/Yorlet, Socrative |
+
+### Nota de método (Orientadora)
+En esta auditoría el **crudo de PinPoint está muy garbled** y la versión de AI Studio (hecha con el
+audio) es, en general, MÁS fiel. Por eso la mayoría de los hallazgos son COMENTARIOS "verificar con
+audio", no correcciones que reviertan a la rectificada. El riesgo principal detectado es inverso al
+habitual: AI Studio **añade entidades y contenido sensible** (nombres de estudiantes, datos clínicos)
+que el crudo no trae — recuperación legítima desde el audio o invención; no se puede dirimir sin oír.
+Claude no escuchó el audio; árbitro = crudo. Falta la sección `=== CAMBIOS ===` de AI Studio (no vino).

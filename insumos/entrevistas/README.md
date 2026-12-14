@@ -9,7 +9,7 @@ captura la participación estudiantil.
 |---|---|---|---|---|---|
 | `P-director.docx` | Director | M | **Sí** (E:/P:, auditada contra oído humano) | — | Patrón oro. No pasa por AI Studio. |
 | `P-mafalda.docx` | Mafalda | F | No | estándar | — |
-| `P-orientadora.docx` | Orientadora | F | No | estándar | "tía Jimita/Jimena" |
+| `P-orientadora.docx` | Orientadora | F | **Sí** (AI Studio) → **AUDITADA** | estándar | "tía Jimita/Jimena" |
 | `P-profjefe-I.docx` | Profesor Jefe (sesión I) | M | No | **ALTO** | grabada en clases: voces de estudiantes |
 | `P-profjefe-II.docx` | Profesor Jefe (sesión II) | M | No | **ALTO** | grabada en clases: voces de estudiantes |
 
@@ -19,6 +19,14 @@ captura la participación estudiantil.
 3. **Auditar** cada una con la skill `/audit-interview-transcription` (diarizada vs. crudo).
 4. Con las 5 auditadas, desbloquear `/code-to-code` (ver ESTADO-PROYECTO.md).
 
+## Subcarpetas
+- `aistudio/` — diarizadas de AI Studio (insumo de auditoría).
+- `crudo-pinpoint/` — crudos de PinPoint con timestamps (árbitro de la auditoría).
+- `auditadas/` — `.docx` finales con comentarios Word anclados.
+- `diccionario-transcripcion.md` — diccionario acumulativo (consultar al inicio de cada auditoría).
+
+Nota: los audios (`.mp3`) NO se versionan (pesados); quedan fuera del repo.
+
 ## Pendiente de recuperar del autor
-- Crudo de PinPoint de cada entrevista (con timestamps).
-- Audio, si está disponible, para resolver dudas de la auditoría.
+- Crudo de PinPoint + audio de Mafalda y Profesor Jefe I/II (para auditarlas).
+- Orientadora: cerrar con audio los 4 hallazgos críticos marcados en el `.docx` (Sarai, Antonia, Lluvince, Alex/Dani).
