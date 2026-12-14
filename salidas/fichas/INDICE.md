@@ -73,8 +73,28 @@ Clúster "tiempo escolar / teorías subjetivas docentes": **DESCARTADOS** — Le
 
 ---
 
-## Lote 4 — pendiente (adultocentrismo + método/contexto, L3/L4)
-- Yáñez ya hecho (Lote 2). Pendientes: Ramírez (2020), Conejeros-Solar (2026), San Martín et al. (2020), Pinnow & Zangori (2024).
-- + cristalización para Metodología: fichar/anclar Tracy (2010) y Ellingson (2009) (no están en la carpeta).
-- + Martinic (2015) **en reserva** (L3): ilustración empírica del reparto adultocéntrico de la voz/tiempo en el aula.
-- **Descartados (M-05):** Leiva-Guerrero, Cortés, Caamaño-Vega (tiempo escolar).
+## Lote 4 — Adultocentrismo + método/contexto (L3/L4) (4/4 ✅)
+
+| # | Ficha | Dictamen | Rinde en | Nota clave |
+|---|-------|----------|----------|------------|
+| 15 | `Pinnow-Zangori-2024.md` | **ALTO** | M-02 / L1-L2 | **Goffman en acto**: *frame* + *participation framework*; el framing docente decide quién es "participante legítimo". Aval de M-02 y contraste acto↔retrospectivo (Review 2). Repartir con Bjerre |
+| 16 | `San-Martin-et-al-2020.md` | MEDIO (contexto) | L4/L1 | Chile: barreras/facilitadores desde **voz docente**; marco *Guía* (culturas/políticas/prácticas) = linaje de la autoevaluación; autorreporte adulto |
+| 17 | `Ramirez-2020.md` | BAJO-MEDIO | L4 | Mapa conceptual inclusión LatAm. **Candidato a soltar** (parsimonia de contexto) |
+| 18 | `Conejeros-Solar-et-al-2025.md` | BAJO-MEDIO | L4 | Revisión sistemática reciente (actualidad). **Candidato a soltar**. (es 2025, no 2026) |
+
+### Mapa transversal del Lote 4
+- **Goffman (M-02):** Pinnow & Zangori es el segundo pilar junto a Bjerre. Reparto: **Bjerre** → *excluded participation* / ratificación recíproca; **Pinnow** → *participation framework* / framing que legitima la voz. Ambos analizan interacción **en acto** → marcan el contraste con el diseño **retrospectivo** del paper (útil para responder a Review 2).
+- **Contexto chileno / Guía de autoevaluación (L4):** San Martín conecta con el marco culturas/políticas/prácticas (linaje Figueroa y Muñoz 2015 / Booth y Ainscow).
+- **⚠ Parsimonia de "contexto inclusión LatAm":** San Martín + Ramírez + Conejeros se solapan. El paper necesita **a lo sumo uno o dos** para encuadre: San Martín (anclaje chileno + Guía) como preferente; Ramírez/Conejeros candidatos a soltar (Conejeros solo si se quiere una cita 2025).
+
+### Pendiente del Lote 4 (no en carpeta)
+- **Cristalización** para Metodología: **Tracy (2010)** y **Ellingson (2009)** no están en Drive. Ver `insumos/referencias-cristalizacion.md`. Por M-03/M-06 son **nucleares** (dan el valor de una década de estudios), pero el autor pidió referenciarlos/citarlos sin fichaje profundo urgente. Opciones: (a) buscar en web para anclar con verbatim real; (b) el autor sube los PDF a la carpeta. **Pendiente de su indicación.**
+- **Martinic (2015)** en reserva (L3): ilustración empírica del reparto adultocéntrico de la voz/tiempo en el aula (M-05). Se ficha solo si la Discusión lo pide.
+
+---
+
+## Resumen del fichaje
+- **Fichados: 18** (Lote 1: 6 · Lote 2: 5 · Lote 3: 3 · Lote 4: 4).
+- **Descartados (M-05):** Leiva-Guerrero (2024), Cortés et al. (2024), Caamaño-Vega et al. (2023) — tiempo escolar.
+- **En reserva:** Martinic (2015).
+- **Pendiente externo:** Tracy (2010), Ellingson (2009) — cristalización (no en carpeta).
