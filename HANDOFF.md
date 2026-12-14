@@ -1,94 +1,65 @@
-# Handoff — proyecto Escucha · sesión 2026-12-14
+# Handoff de sesión — 2026-12-14
 
-**Propósito de este documento.** Traspaso de estado para alinear el proyecto. Esta sesión trabajó sobre la
-rama `claude/tender-maxwell-uph75k`, que **se derivó y no está del todo actualizada** respecto del estado
-real del proyecto (Drive incluido). Este handoff es una **vista derivada** del memorándum y del trabajo de
-la sesión; la fuente de verdad de las decisiones es `memorandum.md`.
+Traspaso de **esta sesión** (no del proyecto completo). Rama: `claude/tender-maxwell-uph75k`
+(repo `th3steban1/Escucha`). Todo lo de abajo está **commiteado y pusheado** en esa rama.
 
-**Rama:** `claude/tender-maxwell-uph75k` (repo `th3steban1/Escucha`). Todos los entregables de abajo están
-commiteados y pusheados ahí.
+## En qué avanzó la sesión
+1. **Auditoría de las 2 últimas entrevistas** (quedó auditado el corpus de 6 entrevistas / 5 participantes):
+   - Profesor Jefe I — 9 comentarios in situ. Diarización impecable; SIN crudo PinPoint (auditada solo por
+     estructura + cotejo). 0 críticos.
+   - Profesor Jefe II — 7 comentarios. CON crudo PinPoint; reconstrucción de alta calidad. 0 críticos.
+2. **Ficha de Pötschulat (2026)** con `/fichaje-plural` → fuente metodológica del motor goffmaniano.
+3. **Documento metodológico** de la adaptación goffmaniana de `/code-to-code` (autónomo, no ejecutable).
+4. **Agenda de cristalización con Ignacio** (7 puntos de anclaje goffmaniano abiertos, con la cita a
+   capturar en cada uno).
+5. **Informes de prácticas incorporados** como corpus principal desde el Drive (1 materializado, 2
+   registrados).
 
----
+## Qué se decidió
+- **M-02** (en `memorandum.md`, connotado con `/pepe-grillo`): hacer una reunión de **cristalización con
+  Ignacio**; giro de un encuadre de *tensiones* a uno que *reporta la operación* (hacerse cargo); las 2
+  entrevistas de 2024 **no corren** en el corpus pero gatillaron la recodificación 2025; el corpus es lo
+  principal y estas reflexiones son secundarias. **Estado abierto** (se cierra tras la reunión).
+  - Un punto quedó **"por confirmar"**: si el "cambio de títulos" reformula las 5 categorías EPA o solo el
+    modo de reportarlas.
+- **Corpus principal = 6 entrevistas + informes de prácticas** (no solo triangulación). Resuelve los puntos
+  2 y 4 de la agenda.
+- **Libro de códigos** = recodificación EPA de 5 categorías. **Motor** = Transcript Frame Analysis
+  (Pötschulat). Anonimización y formato E:/P: quedaron como **no bloqueantes**.
 
-## 1. Qué es el proyecto (una línea)
-Paper "Escucha adulta y participación estudiantil" (Fica-Pinol & Figueroa-Céspedes): estudio de caso
-cualitativo sobre la **escucha adulta** en una autoevaluación escolar inclusiva (Colegio Lo Cañas). Fase
-actual: preparar el corpus y el motor de codificación antes de etiquetar.
+## Dónde están los archivos (rama `claude/tender-maxwell-uph75k`)
+- `insumos/entrevistas/auditadas/Entrevista-Profesor-Jefe-I-AUDITADA.docx`
+- `insumos/entrevistas/auditadas/Entrevista-Profesor-Jefe-II-AUDITADA.docx`
+- `insumos/entrevistas/diccionario-transcripcion.md` (registro de auditorías + notas de método, actualizado)
+- `insumos/fichas/ficha-Potschulat-2026.md`
+- `insumos/code-to-code-escucha-goffmaniano.md`
+- `insumos/congreso/agenda-cristalizacion-ignacio.md`
+- `insumos/informes-practicas/README.md` (manifiesto con IDs de Drive)
+- `insumos/informes-practicas/proyecto-de-practica.md` (texto materializado)
+- `memorandum.md` (entrada M-02)
+- `HANDOFF.md` (este archivo)
 
-## 2. Corpus (estado real acordado esta sesión)
-**Corpus PRINCIPAL = entrevistas + informes de prácticas.**
+## Commits de la sesión (más reciente primero)
+```
+dd5768d  Handoff de sesión + informes de prácticas (corpus principal) desde Drive
+0a6f1f8  Corpus principal = 6 entrevistas + informes de prácticas; cierre de puntos 2 y 4 (M-02)
+a5cf911  Memorándum M-02: cristalizar con Ignacio (giro de tensiones -> reportar la operación)
+64017d4  Code-to-code goffmaniano (doc metodológico) + agenda de cristalización con Ignacio
+d55d201  Ficha Pötschulat (2026) con fichaje-plural: fuente metodológica del motor goffmaniano
+c420000  Auditoría Profesor Jefe Parte II: docx con 7 comentarios in situ + diccionario
+0633414  Auditoría Profesor Jefe Parte I: docx con 9 comentarios in situ + diccionario
+```
 
-### 2.1 Entrevistas — 6 entrevistas / 5 participantes (todas auditadas esta sesión)
-| Entrevista | Diarización | Auditoría | Árbitro | Críticos |
-|---|---|---|---|---|
-| Director | patrón (E/P contra oído) | — (patrón) | oído humano | — |
-| Orientadora | AI Studio | ✅ `auditadas/Entrevista-Orientadora-AUDITADA.docx` | crudo PinPoint | 4 |
-| Mafalda | AI Studio | ✅ `auditadas/Entrevista-Mafalda-AUDITADA.docx` | crudo PinPoint | 0 |
-| Docente Convivencia | AI Studio | ✅ `auditadas/Entrevista-Docente-Convivencia-AUDITADA.docx` | crudo PinPoint | 1 |
-| Profesor Jefe I | AI Studio | ✅ `auditadas/Entrevista-Profesor-Jefe-I-AUDITADA.docx` | SIN crudo (solo estructura) | 0 |
-| Profesor Jefe II | AI Studio | ✅ `auditadas/Entrevista-Profesor-Jefe-II-AUDITADA.docx` | crudo PinPoint | 0 |
+## Qué queda pendiente (para la próxima sesión)
+- Validar el punto "por confirmar" de M-02.
+- Ingestar el texto de los 2 informes restantes (Informe Final de Práctica 1.6 MB; Informe_Lo_Cañas 85.6 MB
+  — solo texto, no el binario). IDs en `insumos/informes-practicas/README.md`.
+- Reunión de cristalización con Ignacio → volcar citas y cerrar M-02.
+- Verificaciones "con audio" del diccionario (solo el usuario).
+- Luego: correr `/code-to-code` con la especificación goffmaniana (empezar por el Director).
 
-Las 2 entrevistas de 2024 (equipo desarrollador) **no corren** en el corpus (ver M-02).
-
-### 2.2 Informes de prácticas (corpus principal; en Drive)
-Carpeta Drive: https://drive.google.com/drive/folders/1RQyfVTkZUTN_D2l1QL14AW8zkXCeopQH
-- ✅ **Proyecto de Práctica** (2018) → texto materializado en `insumos/informes-practicas/proyecto-de-practica.md`
-- ⏳ **Informe Final de Práctica Profesional** (1.6 MB, id `1qsVVFfZBRl_9rAjCvTa2FfSR63Wh_4k-`) → falta ingestar texto
-- ⚠️ **Informe_Lo_Cañas** (85.6 MB, id `1zVvPJJ6QJPSjIUZXSfCdugblnxp5ahvy`) → demasiado pesado para git; ingestar solo texto o dejar como referencia
-
-## 3. Libro de códigos y motor de análisis
-- **Libro de códigos** = recodificación **EPA de 5 categorías** (fuente: `insumos/congreso/ponencia-EPA.txt`,
-  `presentacion-EPA.txt`). Nació de análisis temático-narrativo (Riessman), NO goffmaniano.
-- **Motor** = adaptación goffmaniana de `/code-to-code` basada en el **Transcript Frame Analysis** de
-  Pötschulat (2026). Documento metodológico autónomo: `insumos/code-to-code-escucha-goffmaniano.md`.
-  Correspondencia: strip ≈ ancla literal; primary framework ≈ sentido atribuido; collective framework ≈
-  categoría EPA; keying = patrón; fabrication = contradicción pautada; 3 frames = 3 fases.
-- **Ficha de la fuente metodológica:** `insumos/fichas/ficha-Potschulat-2026.md` (dictamen: CONTRIBUYENTE
-  REAL ALTO).
-
-## 4. Decisiones connotadas (memorandum.md)
-- **M-01** (2026-12-13): reanclar "escucha adulta" como objeto + fundamentar el relato retrospectivo
-  (perezhivanie + frames de Goffman). Cerrado.
-- **M-02** (2026-12-14): cristalizar con Ignacio; de un *giro de tensiones* a uno que *reporta la operación*
-  (hacerse cargo); las 2024 no corren pero gatillaron la recod 2025; corpus = principal, reflexiones =
-  secundarias. **Estado abierto** (se cierra tras la reunión). Un punto marcado "por confirmar" (ver §6).
-
-## 5. Entregables producidos esta sesión (todos en la rama)
-- 2 docx auditados nuevos: Profesor Jefe I y II (`insumos/entrevistas/auditadas/`).
-- `insumos/entrevistas/diccionario-transcripcion.md` actualizado (registro de las 6 auditorías + notas de método).
-- `insumos/fichas/ficha-Potschulat-2026.md` (fichaje-plural).
-- `insumos/code-to-code-escucha-goffmaniano.md` (documento metodológico autónomo).
-- `insumos/congreso/agenda-cristalizacion-ignacio.md` (7 puntos para la reunión).
-- `insumos/informes-practicas/` (manifiesto + Proyecto de Práctica materializado).
-- `memorandum.md` (entrada M-02).
-
-## 6. Pendientes y decisiones abiertas
-**Decisiones del usuario pendientes:**
-1. **Validar el punto "por confirmar" de M-02:** ¿el "cambio de títulos" = reformular las 5 categorías EPA
-   hacia un registro de "operación/hacerse cargo", o se mantienen los títulos y cambia el modo de reportar?
-2. **Anonimización** (acordado como no bloqueante): criterio único para nombres reales acumulados (Luis
-   Mansilla, Pato, Nicole, Hugo, Bastián, Martín). Aplicable sobre los docx auditados.
-3. **Formato E:/P:** (no bloqueante): unificar Mafalda (quedó Esteban:/Mafalda:) al resto (E:/P:).
-
-**Tareas técnicas pendientes:**
-- Ingestar texto de los 2 informes restantes (Informe Final de Práctica; texto de Lo_Cañas).
-- Verificaciones "con audio" acumuladas en el diccionario (solo el usuario, de oído).
-- Reunión de cristalización con Ignacio → volcar citas a la agenda y al documento metodológico; cerrar M-02.
-
-## 7. Alineación de la rama (lo que este handoff ayuda a resolver)
-Esta rama está derivada y desalineada en al menos estos puntos; conviene reconciliar:
-- **`ESTADO-PROYECTO.md`** del repo quedó desactualizado: no refleja las 6 auditorías, la ficha, el
-  documento metodológico ni M-02. Debería regenerarse desde este handoff + `memorandum.md`.
-- **Drive vs repo (transcripciones):** en Drive hay versiones **Definitivas** (subcarpeta "Transcripciones
-  Entrevista": Director, Orientadora, Mafalda, Profesor Jefe, Docente Convivencia) que pueden diferir de las
-  **AUDITADAS** del repo. Hay que decidir cuál es la canónica para codificar (sugerencia: las auditadas del
-  repo, con las correcciones ya marcadas, salvo que las Definitivas ya incorporen esas correcciones).
-- **Informes de prácticas:** recién incorporados como corpus principal; faltan 2 por ingestar.
-
-## 8. Próximo paso sugerido
-Tras cerrar §6.1 y la reunión con Ignacio: correr `/code-to-code` con la especificación goffmaniana sobre
-la primera fuente (sugerido: el **Director**, patrón ya diarizado contra oído), en modo tramo a tramo con
-pausa de auditoría humana.
-
----
-*Vista derivada generada por pepe-grillo el 2026-12-14. Fuente de verdad de decisiones: `memorandum.md`.*
+## Nota de alineación (por qué este handoff)
+La rama está derivada y desalineada: `ESTADO-PROYECTO.md` NO refleja lo de esta sesión (habría que
+regenerarlo). Además, en el Drive existen versiones **Definitivas** de las entrevistas (subcarpeta
+"Transcripciones Entrevista") que pueden diferir de las **AUDITADAS** del repo: decidir cuál es la canónica
+antes de codificar.
