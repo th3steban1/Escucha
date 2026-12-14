@@ -1,6 +1,6 @@
 # Entrevistas — insumos para /code-to-code
 
-5 entrevistas / 4 participantes (Profesor Jefe en dos sesiones). Entrevistador masculino, el mismo
+6 entrevistas / 5 participantes (Profesor Jefe en dos sesiones). Entrevistador: Esteban (masculino), el mismo
 en todas. Rectificadas por humano, pero **sin separación entrevistador/entrevistado** (salvo el
 Director). Duración aprox. 1 h c/u. Tema: evaluación del taller de participación y cómo la escuela
 captura la participación estudiantil.

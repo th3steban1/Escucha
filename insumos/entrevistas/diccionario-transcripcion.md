@@ -35,6 +35,8 @@ Regla: nunca registrar como entidad CONFIRMADA un nombre que solo aparece en la 
 | Pato / Pati / Pablo (centro de alumnos) | adulto | **(¿?)** — grafía inconsistente | Orientadora |
 | Carmen Gloria | adulta (colega) | **(¿?)** — no está en el crudo | Orientadora |
 | Martina (tía) | profesora de primero | confirmado | Orientadora |
+| Luis Mansilla | DOCENTE DE CONVIVENCIA (entrevistado) | **(¿?)** — nombre real surge solo en rectificada [58:56]; **anonimizar** | Convivencia |
+| PADEM | plan municipal (crudo: «panel») | corregido | Convivencia |
 | CAPS | dispositivo de salud mental | confirmado | Orientadora |
 | Paz Ciudadana / Paz Educa, ATE, PEI, SIMCE | programas/siglas | confirmado | Director |
 | Socrative | app de aula (¿"Sócrates"?) | **(¿?)** | Orientadora |
@@ -55,6 +57,7 @@ quedai/estai/podís/vos · weón (si aparece) · harto
 |---|---|---|---|---|---|---|
 | 2026-12-14 | Orientadora | Esteban | estándar (F vs M) | 281 | 4 críticos (entidades/contenido sensible añadido) + 9 menores | Sarai, Antonia, Lluvince, Dani, empapada/entrampada, dolor/abandono, Pato/Pablo, Carmen Gloria, Violeta/Yorlet, Socrative |
 | 2026-12-14 | Mafalda | Esteban | estándar (F vs M) | 406 (203/203) | 0 críticos; diarización impecable; ~9 menores de fidelidad | respicentes→reticentes, Alex(¿), Eliezer/Eleazar, Yorlet(¿), escuela/espuelas, 45 min, CRA, pyme |
+| 2026-12-14 | Docente Convivencia | Esteban | ALTO (M vs M) | 486 (231/239) | 1 crítico (nombre real del participante) + ~6 menores | Luis Mansilla(anonimizar), Jonathan/Martín, panel→PADEM, cuadro→educadora, tigres→chiquillos, magnetofónicamente, magiar |
 
 ### Nota de método (Orientadora)
 En esta auditoría el **crudo de PinPoint está muy garbled** y la versión de AI Studio (hecha con el
