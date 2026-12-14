@@ -27,16 +27,19 @@ producida por los investigadores cruzando el "documento in vivo" con su propio r
 **Cita a capturar de Ignacio.** Cómo describe él el paso del "documento in vivo" a la recodificación
 2025: ¿qué se ganó, qué se perdió, en qué momento del viaje ocurrió.
 
-## Punto 2 — Composición y conteo del corpus (6 vs 7)
-**Lo que no está claro.** El paper describe **7 entrevistas** (5 de 2019, equipo pedagógico + 2 de
-diciembre 2024, equipo desarrollador, retrospectivas) + 2 informes institucionales. El corpus que se está
-auditando/codificando son **6 entrevistas / 5 participantes** (Director, Orientadora, Mafalda, Profesor
-Jefe I y II, Docente de Convivencia). ¿Las 2 entrevistas 2024 del equipo desarrollador entran al
-etiquetado, o son otro frame? ¿Profesor Jefe I/II cuentan como 1 o 2 de las "5 de 2019"?
-**Tensión.** El N y la composición cambian qué es "shared account of multiple participants" (base de los
-keyings/fabrications).
-**Cita a capturar.** Acuerdo explícito sobre qué entrevistas componen el corpus de codificación y cuáles
-quedan como contexto/triangulación.
+## Punto 2 — Composición del corpus de codificación — RESUELTO (M-02) / ajuste pendiente
+**Resuelto (M-02).** Las 2 entrevistas de diciembre 2024 (equipo desarrollador) **no corren** en el
+corpus de codificación: quedan como reflexión del proceso (ver Punto 4). El corpus de codificación es:
+- **6 entrevistas / 5 participantes** (Director, Orientadora, Mafalda, Profesor Jefe I y II, Docente de
+  Convivencia), y
+- **los informes de prácticas** (en Drive), que el usuario consigna como **corpus principal**, no solo
+  como triangulación.
+**Ajuste pendiente.** El paper (ponencia EPA, §Metodología) describe el corpus como "7 entrevistas + 2
+informes institucionales … fortaleciendo la triangulación". Hay dos cosas a corregir/alinear en el paper:
+(a) el conteo de entrevistas (las 2024 salen del corpus codificable); (b) el estatuto de los informes de
+prácticas pasa de *triangulación* a **corpus principal**. ¿Profesor Jefe I/II cuentan como 1 o 2?
+**Cita a capturar.** Acuerdo explícito, para redactar la §Metodología del paper, de qué compone el corpus
+principal (entrevistas + informes de prácticas) y qué queda como contexto/reflexión del proceso.
 
 ## Punto 3 — Voz estudiantil mediada
 **Lo que no está claro.** El corpus son **adultos hablando de/por los estudiantes**. La "voz estudiantil"
@@ -48,14 +51,16 @@ ausencia.
 **Cita a capturar.** Dónde situar la voz estudiantil real (los informes 2019, el taller de Esteban) y
 cómo nombrar honestamente lo que el corpus de entrevistas sí captura.
 
-## Punto 4 — Las 2 entrevistas 2024: ¿keying de segundo orden?
-**Lo que no está claro.** Las 2 entrevistas retrospectivas al equipo desarrollador (2024) son relatos
-*sobre el propio proceso de investigación*, no sobre la escucha en el aula. En TFA podrían leerse como un
-**keying reflexivo** (patrón sobre cómo el equipo significó su propio viaje), de un frame distinto al de
-las 5 de 2019.
-**Tensión.** Mezclarlas con las 2019 en los mismos collective frameworks puede confundir el nivel
-(experiencia escolar vs. metanarrativa del equipo).
-**Cita a capturar.** Cómo lee Ignacio la función de esas 2 entrevistas respecto de las 5.
+## Punto 4 — Las 2 entrevistas 2024: origen reflexivo de la recodificación 2025 — REFORMULADO (M-02)
+**Reformulado (M-02).** Las 2 entrevistas retrospectivas al equipo desarrollador (2024) **no se codifican**;
+su función es haber sido el **origen reflexivo** de la recodificación 2025: la reflexión del proceso que
+surgió con ellas llevó a una categorización reflexiva más asertiva, capaz de capturar la tensión como un
+proceso también de **distensión y producción** (no solo barrera).
+**Lo que queda por decidir.** Si esa reflexión del proceso se reporta en el paper como parte del método
+(cómo se llegó a las categorías) y/o como cita a posteriori de la reunión de cristalización. En clave TFA
+sería un **keying reflexivo** de segundo orden (patrón sobre cómo el equipo significó su propio viaje), de
+un frame distinto al del corpus principal.
+**Cita a capturar.** Cómo describe Ignacio el aporte de esas 2 entrevistas al giro de la recodificación.
 
 ## Punto 5 — La asimetría keying / fabrication entre categorías
 **Lo que no está claro.** La lectura tentativa (documento metodológico §3) marca EPA 2 como *keying* y

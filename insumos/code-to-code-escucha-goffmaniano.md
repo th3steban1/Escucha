@@ -27,6 +27,21 @@ Dos fuentes se cruzan:
 > (b) tratar los puntos del §7 como genuinamente abiertos. El estatuto goffmaniano de la propia
 > recodificación 2025 es uno de ellos.
 
+### 1.1 Corpus principal (M-02)
+
+El corpus que se codifica bajo esta especificación es:
+
+- **6 entrevistas / 5 participantes** (ya diarizadas y auditadas): Director, Orientadora, Mafalda,
+  Profesor Jefe I, Profesor Jefe II, Docente de Convivencia.
+- **Los informes de prácticas** (en Drive — pendientes de incorporar al repo): corpus **principal**, no
+  triangulación. Son documentos; se codifican con la misma gramática TFA (un documento también tiene
+  *strips* y *primary frameworks*; Pötschulat, 2026, p.1154, prevé extender el método a notas de campo,
+  imágenes y mapas).
+
+**No se codifican** (quedan como reflexión del proceso): las 2 entrevistas de diciembre 2024 al equipo
+desarrollador (ver agenda de cristalización, Punto 4). Nota reflexiva: los informes de prácticas son del
+propio investigador-tallerista, lo que intensifica el punto de reflexividad del §7 (doble rol).
+
 ## 2. Correspondencia de conceptos (TFA ↔ code-to-code ↔ EPA)
 
 | TFA (Pötschulat) | code-to-code (genérico) | En este proyecto |
@@ -102,9 +117,9 @@ columnas:
 
 | columna | contenido |
 |---|---|
-| `entrevista` | Director / Orientadora / Mafalda / ProfJefe-I / ProfJefe-II / Convivencia |
-| `timestamp` | [MM:SS] del tramo |
-| `hablante` | E / P / OTRO |
+| `fuente` | Director / Orientadora / Mafalda / ProfJefe-I / ProfJefe-II / Convivencia / informe-practica-<n> |
+| `ubicacion` | [MM:SS] del tramo (entrevistas) · página/§ (informes de prácticas) |
+| `hablante` | E / P / OTRO (entrevistas) · autor del informe (informes) |
 | `strip` | ancla literal (verbatim) |
 | `primary_framework` | sentido atribuido por el participante |
 | `categoria_EPA` | 1–5 (o "emergente: <nombre>") |
@@ -135,15 +150,18 @@ Heredadas del motor genérico y reforzadas por la ficha de Pötschulat:
 ## 7. Puntos de anclaje goffmaniano abiertos
 
 Se tratan en detalle en `insumos/congreso/agenda-cristalizacion-ignacio.md` (agenda de la reunión de
-cristalización). En síntesis: (1) estatuto goffmaniano de la recodificación 2025; (2) composición y
-conteo del corpus (6 vs 7 entrevistas); (3) voz estudiantil mediada; (4) las 2 entrevistas 2024
-retrospectivas como posible keying de segundo orden; (5) la asimetría keying/fabrication entre
-categorías; (6) la reunión misma como acto de cristalización.
+cristalización). En síntesis: (1) estatuto goffmaniano de la recodificación 2025; (2) composición del
+corpus — **resuelto (M-02)**: 6 entrevistas + informes de prácticas como corpus principal, 2024 fuera;
+queda alinear el paper; (3) voz estudiantil mediada; (4) las 2 entrevistas 2024 como **origen reflexivo**
+de la recodificación — reformulado (M-02); (5) la asimetría keying/fabrication entre categorías; (6) la
+reunión misma como acto de cristalización.
 
 ## 8. Qué falta antes de codificar
 
 - Validar este documento con Ignacio (reunión de cristalización).
 - Resolver (o dejar explícitamente en suspenso y documentado) los puntos del §7.
+- **Incorporar los informes de prácticas al repo** (bajarlos del Drive) y darles un identificador
+  (`informe-practica-<n>`); sin ellos el corpus principal está incompleto.
 - Decidir anonimización y formato E:/P: (ya acordado como no bloqueante).
-- Entonces: correr `/code-to-code` con esta especificación sobre la primera entrevista (sugerido: el
+- Entonces: correr `/code-to-code` con esta especificación sobre la primera fuente (sugerido: el
   Director, por ser patrón ya diarizado contra oído).
