@@ -2,6 +2,14 @@
 
 Memoria metacognitiva append-only: decisiones, giros y reflexiones del equipo, en la voz del usuario. Entradas de la más reciente a la más antigua. No se reescriben; una decisión que cambia se registra como entrada nueva que enlaza a la anterior.
 
+### M-04 · Escribir en la voz del autor; perfil retórico capturado — 2026-12-14
+- **Disparador:** pedido explícito del usuario durante el fichaje
+- **Qué se decidió:** criterio permanente — las reescrituras conservan la voz del autor, no la aplanan a prosa genérica de IA. Se capturó un **perfil de movidas retóricas** en `salidas/estilo/perfil-voz-autor.md`, anclado con verbatim del doc en vivo.
+- **Alternativas consideradas:** —
+- **Reflexión en voz alta:** el usuario señala que casi todo el escrito en vivo es de tiempo **pre-IA**, por lo que ahí está su forma "limpia"; pide capturar esas formas de escribir porque son parte de su voz, para que el trabajo posterior la respete.
+- **Estado:** cerrado (criterio vigente); el perfil queda abierto a validación/corrección del autor.
+- **Enlaces:** salidas/estilo/perfil-voz-autor.md
+
 ### M-03 · Resolver la validez por cristalización (Tracy; Ellingson), no por triangulación — 2026-12-14
 - **Disparador:** iteración del usuario / decisión acordada (a propósito del reparto perezhivanie–Goffman)
 - **Qué se decidió:** la resolución metodológica del artículo **no** se hace por triangulación (como se pretendía antes), sino por **cristalización, vía Tracy y Ellingson**. Es lo que hace cuajar el valor científico tanto de la propuesta conceptual como de la indagación empírica.
