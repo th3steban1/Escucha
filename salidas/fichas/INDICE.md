@@ -29,12 +29,35 @@ Lentes deductivas:
 - **Parsimonia:** Wall absorbe el nivel de Gascón-Godoy (no apilar); citar una sola Nikolidaki.
 
 ### Pendientes de Lote 1
-- Ninguno de escritura. Pausa de auditoría del autor antes del Lote 2 (esquema "por lotes con pausa").
+- Ninguno de escritura.
+
+---
+
+## Lote 2 — Voz / participación (L2) (5/5 ✅)
+
+> Nota: el plan original nombraba autores (Hart/Trilla/Wertsch/Feu) que **no están** en la carpeta real. El Lote 2 se reencuadró contra el corpus efectivo.
+
+| # | Ficha | Dictamen | Rinde en | Nota clave |
+|---|-------|----------|----------|------------|
+| 7 | `Yanez-Urbina-et-al-2025.md` | **NUCLEAR (ALTO)** | L1/L2/L3/L4 | **Obra propia y MISMO caso** (IA 2018, suroriente Santiago). Trae las preguntas organizadoras + voz estudiantil directa (Review 1). Resuelve notas del doc "Figueroa y Yáñez" y "Figueroa y Muñoz 2014" (lo cita como *Guía… herramienta de autoevaluación institucional*, 2015). Usó **triangulación** → contraste con cristalización (M-03) |
+| 8 | `Jimenez-Valdes-2022.md` | ALTO | L2/L3 | "incluso en el tenor de las buenas intenciones… no garantizan… actor social" = emitir≠tener voz; dilemas de Manghi (tokenismo chileno) |
+| 9 | `Bjerre-2025.md` | ALTO | L2/L3/L4 | **Goffman**: "excluded participation" / "mise-en-scène of inclusion" / ratificación recíproca (Scheff) → funda M-02 (frames) y nombra el enigma del paper |
+| 10 | `Morentin-Encina-Ballesteros-2024.md` | MEDIO | L2/L4 | Educar = reconocer; "marca de mal alumno"; **relato de vida retrospectivo** → precedente metodológico vs Review 2. (filename dice 2023; es 2024) |
+| 11 | `Garcia-Rubio-et-al-2024.md` | MEDIO-BAJO | L1/L4 | Relación docente engancha; relato retrospectivo. **Parsimonia:** lo cubre Morentin; candidato a soltar. (es 2024) |
+
+### Mapa transversal del Lote 2
+- **Eje del paper (emitir≠tener voz):** Jiménez & Valdés (tutela bienintencionada) + Bjerre (excluded participation / ratificación recíproca) lo nombran con precisión; Yáñez da el caso.
+- **Fundamentación M-02 (Goffman):** Bjerre es el aval externo de usar frames.
+- **Respuesta a la Review 2 (retrospectivo):** Morentin y García-Rubio son precedentes del relato retrospectivo sobre la escolaridad; Yáñez da el contraste triangulación→cristalización (M-03).
+- **Adultocentrismo (L3):** Jiménez & Valdés (Duarte/Gaitán/Voltarelli) refuerza a Wall.
+- **Parsimonia:** García-Rubio solapa con Morentin (elegir uno); no apilar Yáñez/Jiménez/Vergara/Gascón-Godoy para lo mismo; dosificar la autocita de Yáñez.
+
+### Hallazgo de triaje (consignado para auditoría)
+Clúster de 4 textos sobre **tiempo escolar / teorías subjetivas docentes** — Martinic (2015), Leiva-Guerrero (2024), Cortés et al. (2024), Caamaño-Vega et al. (2023) — **probable NO APORTA** a la línea escucha/voz/adultocentrismo de este paper (parecen de otro proyecto). No fichados en profundidad; pendiente de confirmación del autor.
 
 ---
 
 ## Lotes siguientes (pendientes)
-- **Lote 2** — Voz/participación (L2): trío participación (Hart/Trilla/Black-Hawkins), Wertsch (voz), Fielding, Feu et al.
-- **Lote 3** — Adultocentrismo/infancia (L3): Vergara, Jorquera, Rogoff, sutura (Figueroa y Yáñez), + anclaje con Wall.
-- **Lote 4** — Metodología/validez (L4): Tracy (2010) + Ellingson (2009) [cristalización], Riessman (caso narrativo), Stake.
-- (~17 textos restantes de los 23 en "Textos a fichar".)
+- **Lote 3 — Escucha ampliada (L1):** Zanoni et al. (2019) *escucha afinada/sesgo* ⭐, Frías et al. (2023), Costa et al. (2023) *voz/escucha-acontecimiento*. (Zanoni ancla "sesgo como puerta de entrada", M-02.)
+- **Lote 4 — Adultocentrismo + método/contexto (L3/L4):** Yáñez ya hecho; Ramírez (2020), Conejeros-Solar (2026), San Martín et al. (2020), Pinnow & Zangori (2024). + cristalización pendiente (Tracy 2010; Ellingson 2009) para Metodología.
+- **Descarte probable (confirmar):** Martinic, Leiva-Guerrero, Cortés, Caamaño-Vega (tiempo escolar).
