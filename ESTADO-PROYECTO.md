@@ -35,9 +35,9 @@
 - Método, diccionario y registro de auditorías: `insumos/entrevistas/diccionario-transcripcion.md`.
 - **Informes de prácticas** como corpus principal (voz estudiantil real): `insumos/informes-practicas/` (1 materializado: `proyecto-de-practica.md`; 2 registrados por ID en `README.md`).
 
-> ⚠ **Canonicidad a decidir (de M-07/handoff):** en el Drive existen versiones **Definitivas** de las entrevistas
-> (subcarpeta "Transcripciones Entrevista") que pueden diferir de las **AUDITADAS** del repo. Decidir cuál es la
-> canónica antes de codificar.
+> ✅ **Canonicidad resuelta (M-08, 2026-12-14):** las transcripciones **canónicas son las "Definitivas" del Drive**
+> (subcarpeta "Transcripciones Entrevista"), revisadas por el propio autor. Las **AUDITADAS del repo son etapa
+> previa**, no el dato final a codificar. Pendiente: incorporar las Definitivas al repo antes de correr `/code-to-code`.
 
 ## Las 5 categorías de Resultados (consolidadas en la ponencia)
 1. "Todo por los niños, pero sin los niños" — decidir en nombre del estudiantado vs. reconocerlo como interlocutor crítico ("amigo crítico").
@@ -48,6 +48,10 @@
 
 > Origen metodológico de las 5 categorías: **temático-narrativo (Riessman)**, no goffmaniano. La lectura en clave
 > Goffman/Pötschulat es un re-encuadre posterior (ver `insumos/code-to-code-escucha-goffmaniano.md` y M-07).
+>
+> ⚠ **En reformulación (M-08):** el "cambio de título" **transformó la definición operacional y los rótulos** de las
+> categorías (no solo su modo de reporte). La lista de arriba es la **versión EPA pre-cambio**; falta que el autor
+> entregue la nueva formulación (rótulos + definición operacional) para actualizarla.
 
 ---
 
@@ -68,7 +72,7 @@
 ## Foco de la PRÓXIMA sesión (handoff)
 Fichaje, insumos teórico-metodológicos y transcripciones listos. En este orden:
 1. **Reunión de cristalización con Ignacio** (M-07): resolver los 7 puntos de `agenda-cristalizacion-ignacio.md`, volcar las citas al doc metodológico y **cerrar M-07** (hoy abierto). Varias respuestas condicionan cómo corre `/code-to-code` (qué son las 5 categorías en clave Goffman, composición del corpus, voz estudiantil mediada).
-2. **Correr `/code-to-code`** con la especificación goffmaniana, empezando por el Director (resolver antes la canonicidad AUDITADA vs. Definitiva de Drive).
+2. **Correr `/code-to-code`** con la especificación goffmaniana, empezando por el Director (sobre las **Definitivas del Drive**, ya resueltas como canónicas en M-08; incorporarlas antes al repo).
 3. **Reescribir Metodología en clave de cristalización** (M-03/M-06) sobre el doc en vivo: sustituir la lógica de triangulación; fundamentar parcialidad/multiplicidad (voces + temporalidades 2018–2026) como virtud. Insumo listo: `insumos/referencias-cristalizacion.md`.
 4. **Resolver los 12 comentarios del doc** (incluida la cita Figueroa-Céspedes y Muñoz, 2015, ya resuelta en ficha).
 5. **Corregir las 2 frases cortadas** en Metodología.
@@ -80,8 +84,10 @@ Fichaje, insumos teórico-metodológicos y transcripciones listos. En este orden
 - [x] **Fichaje del corpus** (4 lotes) — COMPLETO. Ver `salidas/fichas/INDICE.md`.
 - [x] **Anclar cristalización** (Tracy 2010 / Ellingson 2009) — COMPLETO en `insumos/referencias-cristalizacion.md`.
 - [x] **Transcribir y auditar las entrevistas** — COMPLETO (6 entrevistas / 5 participantes auditadas; ver corpus arriba). `/code-to-code` DESBLOQUEADO.
-- [ ] **Decidir canonicidad** entre transcripciones AUDITADAS (repo) y Definitivas (Drive) antes de codificar.
-- [ ] **Reunión de cristalización con Ignacio** → volcar citas y **cerrar M-07** (hoy abierto). Incluye el punto "Por confirmar" de M-07 (si el "cambio de títulos" reformula las 5 categorías EPA o solo su modo de reporte).
+- [x] **Decidir canonicidad** de las transcripciones — RESUELTO (M-08): canónicas = **Definitivas del Drive** (revisadas por el autor); AUDITADAS del repo = etapa previa.
+- [ ] **Incorporar al repo las transcripciones Definitivas del Drive** (reemplazan a las AUDITADAS como dato a codificar).
+- [ ] **Actualizar las 5 categorías EPA** con los nuevos **rótulos + definición operacional** (M-08), cuando el autor entregue la nueva formulación.
+- [ ] **Reunión de cristalización con Ignacio** → volcar citas y **cerrar M-07** (hoy abierto). (El "Por confirmar" de M-07 quedó resuelto en M-08: el cambio de título alcanza a la definición operacional y a los rótulos.)
 - [ ] **Correr `/code-to-code`** con el motor goffmaniano (empezar por el Director).
 - [ ] Reencuadrar objetivo o fundamentar acceso vía relato adulto (Review 2) — usar cristalización.
 - [ ] Fundamentar foco en posición adulta y no en interacción estudiante–docente (Review 2).
