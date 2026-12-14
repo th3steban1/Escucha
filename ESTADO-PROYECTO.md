@@ -58,7 +58,7 @@
 ## Plan de trabajo (3 skills)
 - **`/chacal`** — ordenar/auditar la propuesta. LISTO. Prioridad: dictamen sobre el constructo "escucha adulta" y la **tensión objetivo↔método** que levantó Review 2.
 - **`/fichaje-plural`** — fichar los textos del corpus en función del paper. **COMPLETO** (4 lotes). Ver `salidas/fichas/INDICE.md` + la ficha metodológica `insumos/fichas/ficha-Potschulat-2026.md`.
-- **`/code-to-code`** — desarrollar Resultados con libro de códigos auditable. **DESBLOQUEADO**: las transcripciones ya existen (ver arriba). Motor goffmaniano especificado. Pendiente: resolver la agenda con Ignacio (M-07) y empezar por el Director.
+- **`/code-to-code`** — desarrollar Resultados con libro de códigos auditable. **DESBLOQUEADO**: las transcripciones ya existen (ver arriba). Motor goffmaniano especificado (`insumos/code-to-code-escucha-goffmaniano.md`) y **primera propuesta del libro de codificación lista** (`salidas/libro-codificacion/libro-codificacion-v1.md`, v1 para validar). Pendiente: validar con Ignacio (M-07) y empezar por el Director.
 
 ## Fichaje — resultado (cerrado)
 - **18 textos fichados** en `salidas/fichas/` (un `.md` por texto), formato fichaje-plural: verbatim+página, triple asidero, DIRECTO vs INFERIDO, confianza, dictamen de aplicabilidad.
@@ -88,7 +88,8 @@ Fichaje, insumos teórico-metodológicos y transcripciones listos. En este orden
 - [ ] **Incorporar al repo las transcripciones Definitivas del Drive** (reemplazan a las AUDITADAS como dato a codificar).
 - [ ] **Actualizar las 5 categorías EPA** con los nuevos **rótulos + definición operacional** (M-08), cuando el autor entregue la nueva formulación.
 - [ ] **Reunión de cristalización con Ignacio** → volcar citas y **cerrar M-07** (hoy abierto). (El "Por confirmar" de M-07 quedó resuelto en M-08: el cambio de título alcanza a la definición operacional y a los rótulos.)
-- [ ] **Correr `/code-to-code`** con el motor goffmaniano (empezar por el Director).
+- [x] **Primera propuesta del libro de codificación** (goffmaniano, 5 categorías EPA como collective frameworks) — `salidas/libro-codificacion/libro-codificacion-v1.md`. Pendiente de validar con Ignacio.
+- [ ] **Correr `/code-to-code`** con el motor goffmaniano y el libro v1 (empezar por el Director).
 - [ ] Reencuadrar objetivo o fundamentar acceso vía relato adulto (Review 2) — usar cristalización.
 - [ ] Fundamentar foco en posición adulta y no en interacción estudiante–docente (Review 2).
 - [ ] Profundizar voz estudiantil con citas más directas (Review 1) — insumos: Yáñez-Urbina et al. 2025 (mismo caso) + informes de prácticas.
