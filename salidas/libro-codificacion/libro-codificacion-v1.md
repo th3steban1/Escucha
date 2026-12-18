@@ -96,6 +96,10 @@ No se codifica palabra suelta ni el turno entero por defecto: se recorta el tram
 - **Ancla prototípica (PPTX s.7):** "Una de las pocas instancias que existen para escuchar la voz de los
   estudiantes es el centro de alumnos. Pero como son alumnos tan chiquititos, como que no se les tomó en
   serio…"
+  > **Aviso de codificación (criterio M-10 / perícopa manda):** cuando esta cita aparece en entrevista (p. ej.
+  > Orientadora [21:06]), leída en su perícopa se codifica mejor como **C5** (instancia/estructura de
+  > participación: el centro de alumnos) + **C1** ("no se les tomó en serio" por ser chiquititos), no como C2.
+  > Esta cita queda como ejemplo *ilustrativo* de C2, no como criterio de asignación.
 - **Subcódigos candidatos:** C2a reciprocidad escucha↔aprendizaje · C2b escucha que desarrolla al adulto ·
   C2c instancia de voz subvalorada por edad.
 - **Riesgo de sobre-atribución:** la cita prototípica tiene cara de keying (instancia de escucha) y de
