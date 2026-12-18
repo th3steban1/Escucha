@@ -28,6 +28,11 @@ de/por los estudiantes**: el *collective framework* agrega cuentas de adultos so
 estudiantil directa. La asignación keying/fabrication de cada categoría es **tentativa** y está abierta a la
 reunión de cristalización (agenda, punto 5).
 
+> **Hallazgo tras el Director (M-12):** la asignación keying/fabrication **no se fija a priori por categoría**.
+> El Director mostró que C1 y C5 tienen **ambas caras** (p. ej. C5 como participación de fachada *y* como
+> acogida de iniciativas). Por tanto, keying/fabrication se determina **por tramo en Frame 3**, no por el rótulo
+> de la categoría. Las lecturas "tentativas" que siguen abajo son solo orientación.
+
 > **Nota M-08:** el "cambio de título" transformó la **definición operacional y los rótulos** de las
 > categorías. Esta v1 usa los rótulos y definiciones de EPA (la formulación vigente que el autor confirma como
 > la nueva). Si tras la reunión cambian rótulos/definiciones, se versiona a v2.

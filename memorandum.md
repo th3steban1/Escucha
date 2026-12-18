@@ -2,6 +2,27 @@
 
 Memoria metacognitiva append-only: decisiones, giros y reflexiones del equipo, en la voz del usuario. Entradas de la más reciente a la más antigua. No se reescriben; una decisión que cambia se registra como entrada nueva que enlaza a la anterior.
 
+### M-12 · Reconciliación de los dos hilos de codificación; EM1 y keying/fabrication por tramo — 2026-12-18
+- **Disparador:** el usuario detecta que el Director se codificó en paralelo en dos hilos y pide rastrear por qué, articularlos y definir cuál pesa en las decisiones del memo ("luz verde" a reconciliar).
+- **Qué se decidió / connotó:**
+  1. **Hilo canónico de codificación = este** ("Codificación del corpus"). El hilo paralelo ("Codificar entrevistas e informes", rama `claude/project-thread-63djoq`, detenido el 15) queda cerrado; ambos nacieron del mismo commit (el libro v1) y codificaron el Director por separado (este hilo 35 P; el otro 28 P + 3 E).
+  2. **Director canónico = 38 tramos** (los 35 P de este hilo + los **3 turnos E** reflexivos portados del hilo paralelo: T70, T90, T178). El CSV de 31 del otro hilo queda superado.
+  3. **Se adopta codificar turnos E sustantivos** (del investigador-tallerista) donde tocan escucha/voz, marcados `hablante=E`, `INFERIDO`, con nota de reflexividad (doble rol / "personal front"). Era decisión de Esteban en el hilo paralelo; se incorpora aquí.
+  4. **keying/fabrication NO se fija a priori por categoría** (el libro v1 lo ponía tentativo: C2=keying, resto=fabrication). El Director mostró que C1 y C5 tienen ambas caras. Se determina **por tramo en Frame 3**. (Coincide con dejar `hallazgo` en "—" durante Frame 1.)
+  5. **Emergente EM1 · "lucidez del marco / autocrítica adultocéntrica"**: el adulto que nombra su propio encuadre desde el que decide/escucha ("todo por los alumnos pero sin alumnos"; "cómo se me ocurría darle la palabra a mocosos"; "los talleres los diseñaste tú… no les preguntaste"). **Satura ya en el Director** y es el giro mismo de M-07 (reportar la operación / hacerse cargo). Queda **connotado y en rastreo** por las demás fuentes; la incorporación al libro la deciden los investigadores (con Ignacio). Es pariente de la "escucha-vigilancia" de M-09.
+- **Alternativas consideradas:** elegir una de las dos codificaciones y descartar la otra —matizada: se toma la de este hilo como base y se porta de la otra lo que aporta (3 turnos E, hallazgos de autoauditoría). Fusionar tramo a tramo las dos versiones del Director —descartado: redundante; convergen en lo sustantivo (C2/C5 densas, C4 fina).
+- **Reflexión en voz alta:** el usuario no recordaba haber abierto dos hilos; el paralelismo vino de la coordinación. Lo valioso del otro hilo (la autoauditoría, el criterio E, el hallazgo keying/fabrication por tramo) se preserva; la memoria y la codificación quedan en un solo lugar.
+- **Estado:** cerrado (reconciliación). Abre: rastrear EM1 en Orientadora→Convivencia; decidir su incorporación con Ignacio.
+- **Enlaces:** salidas/codificacion/autoauditoria-proceso-01-Director.md (portada); salidas/codificacion/codificacion-Director.csv (38 tramos); revisa M-07, M-09, M-10
+
+### M-11 · Reflexión-meta demasiado abierta del investigador (E) → al memo, fechada 13-nov-2024 — 2026-12-18
+- **Disparador:** criterio fijado por Esteban en el hilo paralelo de codificación; se trae a la memoria única.
+- **Qué se decidió:** cuando durante la codificación surja una **reflexión demasiado abierta del turno E** (del investigador-tallerista) que exceda el dato de la entrevista, **no se codifica como cuenta del corpus**: va al **memorándum, fechada 13 de noviembre de 2024** (fecha de la iteración de resultados que llevó a la recodificación 2025) y queda **citable a posteriori por cristalización**.
+- **Alternativas consideradas:** codificar esa reflexión como un tramo más —descartado: no es dato del participante; es meta-reflexión del equipo.
+- **Reflexión en voz alta:** separa el dato (lo que dicen los adultos del corpus) de la reflexión del propio equipo sobre el proceso; esta última pertenece a la capa de cristalización, no a la matriz de códigos. En el Director no apareció una reflexión-meta de ese tipo (los turnos E son dato de 2018), así que nada fue al memo por esta vía todavía.
+- **Estado:** cerrado (criterio permanente de codificación).
+- **Enlaces:** revisa M-07 (cristalización citable), M-12; salidas/codificacion/
+
 ### M-10 · Criterio de codificación: extender la cita a la perícopa para dirimir la categoría — 2026-12-14
 - **Disparador:** pausa de auditoría 2 de code-to-code; el tramo L213 dudaba entre C4 y C2.
 - **Qué se decidió:** cuando un tramo quede entre dos categorías, **dirimir extendiendo un poco más la cita** hasta capturar el **contexto temático y retórico de la perícopa**, y recién ahí asignar la categoría. La categoría la fija el sentido de la perícopa, no la frase mínima que calza con un rótulo.
