@@ -77,10 +77,16 @@ material lo amerite, y dejo que las decisiones dudosas esperen tu visto bueno an
 
 ## 4. Alcance de la corrección
 
-- **Corregidos ahora:** Mafalda y Profesor Jefe (evidencia re-pasada + anclas completas + confianza ajustada).
-- **Pendientes del mismo re-paso:** Orientadora (5% INFERIDO, probablemente bajo) y, en menor medida, Director
-  (18%, ya cercano al criterio; se revisa para confirmar). Requiere releer sus transcripciones para ampliar
-  anclas; lo hago a continuación o cuando Esteban lo indique.
+- **Corregidos ahora:** Mafalda (2→13 INFERIDO, 29%) y Profesor Jefe (2→15, 25%): evidencia re-pasada + anclas
+  ampliadas a cita completa + confianza ajustada. Reverificados `fallas:0`.
+- **Orientadora:** re-pasada la evidencia (1→4 INFERIDO, 18%). Sus anclas ya eran citas completas (se codificó con
+  más cuidado), así que no requirieron ampliación.
+- **Director:** se revisa y **se deja como está**. Ya tenía 7/38 INFERIDO (18%) y sus 7 inferidos **no** coinciden
+  con los 3 turnos E (hay 7 > 3): nunca tuvo el sesgo de la cuota. Es el **benchmark** del criterio honesto. Sus
+  anclas son citas completas. (Lo codificó el hilo paralelo, no esta sesión.)
+
+**Resultado:** las cuatro entrevistas quedan entre 18% y 29% de INFERIDO, derivado de revisar cada tramo, sin
+cuota fija. Antes mis dos entrevistas estaban en 3–4%.
 - **Para Ignacio:** este sesgo metodológico conviene contarlo, porque afecta la credibilidad del DIRECTO/INFERIDO
   como señal de confianza. El criterio refinado de §1 debería quedar escrito en el método (y quizá en el libro v2).
 
