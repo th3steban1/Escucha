@@ -2,6 +2,18 @@
 
 Memoria metacognitiva append-only: decisiones, giros y reflexiones del equipo, en la voz del usuario. Entradas de la más reciente a la más antigua. No se reescriben; una decisión que cambia se registra como entrada nueva que enlaza a la anterior.
 
+### M-14 · El Informe Final de Práctica entra como quinta fuente del corpus (eje retrospectivo del investigador) — 2026-12-19
+- **Disparador:** tras cerrar las 4 entrevistas en Frame 1, el usuario pide aplicar el mismo libro EPA al Informe Final de Práctica Profesional (2018), "el eje retrospectiva de mi persona más representativo de mi proceso de aquel entonces".
+- **Qué se decidió / connotó:**
+  1. **El Informe Final se codifica como QUINTA fuente del corpus principal** (fuente=InformeFinal), con el mismo libro v1 y la misma matriz, no como capa de cristalización aparte. El usuario lo zanja explícitamente: "es parte también del corpus principal".
+  2. **Extiende (no contradice) M-11.** M-11 mandaba al memo la *reflexión demasiado abierta de un turno E dentro de una entrevista*. El Informe es un documento retrospectivo dedicado, del propio investigador-tallerista, ya marcado "corpus principal" en el README de informes; por eso se codifica como fuente, y la reflexividad/doble rol pasa a ser dato analizable, no nota de cristalización.
+  3. **Unidad de codificación = movimiento/párrafo** (no turnos). Texto materializado con párrafos numerados [¶N] para citación rastreable; mismas 12 columnas; hablante/turno=AUTOR; `hallazgo` en "—" (Frame 1).
+  4. **EM1 satura también aquí, en su forma más explícita del corpus**: el adulto-investigador nombra su propio adultocentrismo ("yo mismo soy un adulto", [¶10]) y su "rol normalizador" ([¶9]); y enuncia la tesis del estudio en primera persona ([¶18], "los adultos sistemáticamente nos encargamos de callar, de no escuchar"). Refuerza la decisión (pendiente con Ignacio) de incorporar EM1 al libro.
+- **Alternativas consideradas:** dejar el Informe como capa de cristalización aparte (no fuente de la matriz) —descartada por el usuario; codificar solo fragmentos sueltos —descartada: se codifica entero por movimientos.
+- **Reflexión en voz alta:** el propio informe es el lugar donde su voz de 2018 dice de frente lo que el estudio quiere mostrar; tratarlo como fuente (y no como mero telón reflexivo) hace del doble rol un dato del corpus, coherente con la cristalización (capas y tiempos) de M-03/M-06.
+- **Estado:** cerrado (decisión de alcance del corpus). Hecho: Informe materializado y codificado (21 tramos, fallas:0, INFERIDO 14%). Abre: decidir con Ignacio si el Informe pondera igual que las entrevistas en la matriz y la incorporación de EM1 al libro.
+- **Enlaces:** salidas/codificacion/informe-final-practica.txt; salidas/codificacion/codificacion-Informe-Final.csv; insumos/informes-practicas/README.md; revisa M-11, M-12 (EM1), M-02 (perezhivanie/reflexividad)
+
 ### M-13 · El sesgo del "inferido de a dos": criterio afinado DIRECTO/INFERIDO y anclas de perícopa completa — 2026-12-19
 - **Disparador:** iteración del usuario al revisar las autoauditorías por tramo de Mafalda y Profesor Jefe. Le perturba que "cada vez que pausas solo haces dos inferidos, como si lo tuviera prescrito que debes entregar dos, cuando en verdad tiene que ser un ejercicio exhaustivo y detenido, capturando la cita completa y no solo en partes".
 - **Qué se decidió / connotó:**
