@@ -2,6 +2,17 @@
 
 Memoria metacognitiva append-only: decisiones, giros y reflexiones del equipo, en la voz del usuario. Entradas de la más reciente a la más antigua. No se reescriben; una decisión que cambia se registra como entrada nueva que enlaza a la anterior.
 
+### M-15 · Las dos notas de campo (cocinerías) entran como fuentes de la matriz, pese a ser texto de segundo orden — 2026-12-19
+- **Disparador:** el usuario pide someter al libro de códigos dos notas de campo de su propia "cocinería" analítica: Nota 01 (Primera cocinería, 16-ago-2025) y Nota 02 (Robustecimiento del proceso, 19-dic-2026). Ante la consulta sobre su estatuto, zanja: "para mí son fuente de la matriz, así déjalos y trátalos como tal".
+- **Qué se decidió / connotó:**
+  1. **Las dos notas se codifican como fuentes de la matriz** (fuente=NotaCampo01 / NotaCampo02), con el mismo libro v1, no como capa de cristalización aparte. Extiende M-14 (el Informe) y M-11 (la reflexión del investigador): aquí no va al memo, va a la matriz, por decisión explícita del usuario.
+  2. **Advertencia de alcance que queda consignada:** estas notas no observan un aula, observan la cocinería del propio libro de códigos (texto de segundo orden / meta-metodológico). Por eso su rinde EPA es delgado y **todos sus movimientos quedaron INFERIDO**, con confianza Media/Baja (Nota 01: 5 mov.; Nota 02: 5 mov.). Lo que ancla son rastros de categorías (el currículum que entrampa el tiempo, el reparto adultocéntrico de la palabra), el sesgo como puerta de entrada (M-02) y la reflexividad/doble rol; mucho del cuerpo es, en rigor, material de memorándum.
+  3. **EM1 / perezhivanie saturan también aquí** en clave meta: "toda escucha debe reflexionar su propia escucha. Eso es un perezhivanie" (Nota 02); "el sesgo del adulto no es un defecto a tapar sino la puerta de entrada al objeto" (Nota 01). Refuerzan el eje reflexivo del investigador (M-14) y la lógica de cristalización (M-03/M-06).
+- **Alternativas consideradas:** tratarlas como capa de cristalización / EM1 (memo, no matriz) —propuesta por mí dada su naturaleza meta; descartada por el usuario, que las quiere como fuente.
+- **Reflexión en voz alta:** para el usuario, la cocinería del libro es parte del mismo tejido de datos (coherente con asumir el frame propio como condición del método, no contaminación); la matriz incorpora así su propia construcción reflexiva.
+- **Estado:** cerrado (decisión de alcance). Hecho: ambas notas materializadas y codificadas (10 mov. en total, fallas:0, todo INFERIDO). Queda consignada la advertencia de que su peso EPA es de segundo orden, para ponderarlo con Ignacio.
+- **Enlaces:** salidas/codificacion/nota-de-campo-01.md, codificacion-Nota-Campo-01.csv; salidas/codificacion/nota-de-campo-02.md, codificacion-Nota-Campo-02.csv; revisa M-14, M-11, M-02
+
 ### M-14 · El Informe Final de Práctica entra como quinta fuente del corpus (eje retrospectivo del investigador) — 2026-12-19
 - **Disparador:** tras cerrar las 4 entrevistas en Frame 1, el usuario pide aplicar el mismo libro EPA al Informe Final de Práctica Profesional (2018), "el eje retrospectiva de mi persona más representativo de mi proceso de aquel entonces".
 - **Qué se decidió / connotó:**
