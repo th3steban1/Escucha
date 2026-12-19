@@ -2,6 +2,18 @@
 
 Memoria metacognitiva append-only: decisiones, giros y reflexiones del equipo, en la voz del usuario. Entradas de la más reciente a la más antigua. No se reescriben; una decisión que cambia se registra como entrada nueva que enlaza a la anterior.
 
+### M-09 · Reglas de etiquetado de participantes y criterios de redacción de la Metodología — 2026-12-19
+- **Disparador:** pedido explícito del usuario ("/pepe-grillo entras con todo"): fijar las etiquetas de participantes para los Resultados y los criterios de redacción al llevar la metodología al doc in vivo.
+- **Qué se decidió / connotó:**
+  - *Reglas de etiquetado* (anonimato, rigen Resultados): investigadores **I1 = Esteban** (0 años de experiencia profesional al momento del proceso), **I2 = Ignacio** (≈20 años), **I3 = Nicolás** (por confirmar); participantes de la escuela **P1 = Director(a), P2 = Orientador(a), P3 = Profesor Jefe, P4 = Docente de Convivencia, P5 = Mafalda**. Edades de los investigadores: **X** (anonimizadas). *(Mapeo P1-P5 y roles "por confirmar" por el usuario.)*
+  - *Descripción de participantes:* solo **edad** y **función escuela/investigación**, extraídas de las entrevistas. Aviso: las transcripciones disponibles (P3, P4, P5) **no declaran edad**; de P1 y P2 no hay transcripción en el proyecto (solo CSV de codificación del Director).
+  - *Criterios de redacción de la Metodología:* redacción **directa**; el gesto "no X, sino Y" solo donde rinde (al inicio no aporta); **cero raya larga** (regla dura de la guía); voz combinada (A cuerpo, B filo); edición en el doc in vivo como **edición directa en calipso `#0096A0`**, no modo sugerencia (guia-estilo-fusionada §5).
+  - *Aclaración conceptual:* se explicita "contradicción pautada" en la tabla y en el procedimiento (desajuste recurrente que afirma y desmiente la escucha a la vez; no imputa falsedad; Pötschulat, 2026, p. 1148).
+- **Alternativas consideradas:** describir la trayectoria reflexiva del equipo nombrando sus publicaciones —descartada por revisión ciega (repetir "Autores, 2022"); se consigna como **transformación de la captura de resultados**, con referencias propias enmascarables.
+- **Reflexión en voz alta:** el usuario quiere la metodología definida paso a paso y en su voz, sin aplanarla; el cuadro claro sobre la contradicción pautada; y su trayectoria y la de Ignacio como **tránsito del análisis** (publicaciones 2020 culturas, 2022 emojilogía, 2025 participación y voz; esas tres, las claves) sin realce.
+- **Estado:** abierto (faltan: edades/criterio de P3-P5, datos de P1-P2, número de asistencia, confirmar mapeo P1-P5; luego, edición en calipso del doc in vivo).
+- **Enlaces:** revisa M-08, M-07, M-04 (voz del autor); `propuesta-metodologia-doc-vivo.md`; `guia-estilo-fusionada.md`; `salidas/estilo/perfil-voz-autor.md`.
+
 ### M-08 · Libro de código reconstruido: dos tiempos y captura de segundo orden, con marcapasos micro↔macro historia (Goodson) — 2026-12-19
 - **Disparador:** iteración del usuario (pedido de preparar/"traducir al documento" el libro de código inicial reconstruido).
 - **Qué se connotó / decidió:** se reconstruye el libro de código para explicitar la **operación en dos tiempos**. *Primer tiempo:* frames de inicio inductivos (origen temático-narrativo, resultados 2025), con la tensión sincrónica **articular ↔ obturar** la escucha adulta. *Segundo tiempo:* **rearticulación (*rekeying*) en 2026** → **captura analítica de segundo orden**, con la tensión diacrónica primer ↔ segundo tiempo (2.ª tensión, confirmada). Licencia de validez: **cristalización** (Ellingson; Tracy). **Marcapasos goodsonianos = relación micro-historia (*story*) ↔ macro-historia (*history*):** el relato refracta el período socio-político, no lo ilustra.
