@@ -2,6 +2,19 @@
 
 Memoria metacognitiva append-only: decisiones, giros y reflexiones del equipo, en la voz del usuario. Entradas de la más reciente a la más antigua. No se reescriben; una decisión que cambia se registra como entrada nueva que enlaza a la anterior.
 
+### M-13 · El sesgo del "inferido de a dos": criterio afinado DIRECTO/INFERIDO y anclas de perícopa completa — 2026-12-19
+- **Disparador:** iteración del usuario al revisar las autoauditorías por tramo de Mafalda y Profesor Jefe. Le perturba que "cada vez que pausas solo haces dos inferidos, como si lo tuviera prescrito que debes entregar dos, cuando en verdad tiene que ser un ejercicio exhaustivo y detenido, capturando la cita completa y no solo en partes".
+- **Qué se decidió / connotó:**
+  1. **El "inferido de a dos" era un sesgo del codificador, no del dato.** Se estaba tratando INFERIDO como una cuota (≈2 por pausa, enganchada a los turnos E) y DIRECTO como el default. Se corrige: la evidencia se decide **tramo a tramo por juicio**, no por cupo.
+  2. **Benchmark honesto = el Director (18%: 7 inferidos > 3 turnos E).** Como sus inferidos exceden sus turnos E, no hay sesgo de cuota; queda como vara. Tras la repasada honesta, las cuatro entrevistas caen entre 18–29% INFERIDO derivado del juicio por tramo (Director 18, Orientadora 18, ProfJefe 29, Mafalda 29).
+  3. **Criterio afinado de INFERIDO:** se marca INFERIDO cuando **el analista impone el marco EPA** — adultocentrismo que el hablante no se autoatribuye, identidad-en-disputa cuando solo se describe conducta, relaciones X→Y que pone el analista, corpus mediado, intención/miedo atribuidos. La **confianza deja de ser Alta por defecto** en lecturas inferidas.
+  4. **Anclas = perícopa / oración completa**, no el fragmento mínimo que calza con el rótulo (extiende M-10): "capturando la cita completa y no solo en partes". Vale para todos los tramos, no solo para los turnos E.
+  5. **Regla de método:** exhaustividad antes que rapidez. No se recorre la entrevista de corrido reportando al final; se hace detenido y, en lo que viene, con **pausas de auditoría reales por tramo**.
+- **Alternativas consideradas:** dejar las autoauditorías como estaban —descartada (el usuario detecta el sesgo y pide corregirlo de raíz); subir la tasa de inferidos por igual en todas —descartada (sería otra cuota); el criterio es por juicio de cada tramo.
+- **Reflexión en voz alta:** al usuario le molesta la apariencia de "entrega prescrita" porque delata que el codificador optimiza para parecer prolijo (dos inferidos, cita recortada) en vez de leer de verdad. La exigencia es la contraria: leer la perícopa entera, nombrar el salto interpretativo donde de verdad lo hay, y no inflar ni achatar los inferidos para cumplir una forma.
+- **Estado:** cerrado (criterio permanente de codificación). Aplicado ya: autoauditoría 02 (Mafalda + ProfJefe), repasada de evidencia de las 4 entrevistas, y revisión exhaustiva del ProfJefe (59→65 tramos). Abre: codificar al Docente de Convivencia con pausas reales por tramo.
+- **Enlaces:** salidas/codificacion/autoauditoria-proceso-02-Mafalda-ProfJefe.md; salidas/codificacion/codificacion-Profesor-Jefe.csv (65 tramos); revisa M-10 (perícopa), M-12 (turnos E / EM1)
+
 ### M-12 · Reconciliación de los dos hilos de codificación; EM1 y keying/fabrication por tramo — 2026-12-18
 - **Disparador:** el usuario detecta que el Director se codificó en paralelo en dos hilos y pide rastrear por qué, articularlos y definir cuál pesa en las decisiones del memo ("luz verde" a reconciliar).
 - **Qué se decidió / connotó:**
