@@ -2,6 +2,14 @@
 
 Memoria metacognitiva append-only: decisiones, giros y reflexiones del equipo, en la voz del usuario. Entradas de la más reciente a la más antigua. No se reescriben; una decisión que cambia se registra como entrada nueva que enlaza a la anterior.
 
+### M-07 · La naturaleza del análisis es un tejido Riessman × Goffman; la costura la hace el cedazo de Pötschulat — 2026-12-19
+- **Disparador:** iteración del usuario (reflexión sobre la naturaleza del análisis/presentación de la metodología; pedido explícito de connotar).
+- **Qué se connotó:** la naturaleza del análisis **no es temático-narrativa a secas sino un tejido Riessman × Goffman**. Las 5 categorías nacen temáticas-narrativas (Riessman, 2008) y luego se *goffmanizan*; **Burke queda implícito** (para la propuesta resulta demasiado lejano) y el peso recae en **Goffman**. No reemplaza la "Advertencia de origen" (§0 del libro de códigos): la **ratifica como secuencia de dos capas**.
+- **Alternativas consideradas:** presentar la metodología como temático-narrativa (Riessman) a secas —descartada: deja la tensión "floja y meramente descriptiva"; tratar la lectura goffmaniana como barniz *a posteriori* —matizada: es **costura analítica, no adorno**; nombrar a Burke (pentada/dramatismo) en el texto —descartada por lejanía y parsimonia, queda de trasfondo.
+- **Reflexión en voz alta:** el usuario subraya que lo importante es **clarificar el procedimiento**. No se trató solo de determinar el foco narrativo, sino de **cómo ese foco narrativo reconstruye cierto tipo de *frame* para perfilar la escucha**. Por eso lo puramente temático queda flojo y descriptivo; Goffman —por el **cedazo de Pötschulat (TFA)**— permite una **costura real y más completa dentro del proceso mismo de articulación de la escucha adulta**. *(Dramatística = modo de análisis; cristalización (M-03/M-06) = lógica de validez: dos planos distintos. —lectura de pepe-grillo, por confirmar.)*
+- **Estado:** cerrado (connotación); abre la tarea de presentar la Metodología como procedimiento de dos capas (ver M-08).
+- **Enlaces:** revisa M-01, M-02, M-03, M-06; `libro-codificacion-v1.md` (§0; tabla TFA↔code-to-code); ficha Pötschulat 2026 (TFA).
+
 ### M-06 · La cristalización es el fondo metodológico, no un adorno — 2026-12-14
 - **Disparador:** iteración del usuario tras el cierre del Lote 2 (a propósito de que Yáñez et al. 2025 y Jiménez & Valdés 2022 resolvían su rigor por triangulación)
 - **Qué se decidió:** confirmar y profundizar M-03 — en este estudio **la cristalización es mucho más importante que la triangulación**. No es una preferencia de estilo: es lo que sostiene el escrito.
