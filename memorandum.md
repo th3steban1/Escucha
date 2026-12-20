@@ -2,6 +2,18 @@
 
 Memoria metacognitiva append-only: decisiones, giros y reflexiones del equipo, en la voz del usuario. Entradas de la más reciente a la más antigua. No se reescriben; una decisión que cambia se registra como entrada nueva que enlaza a la anterior.
 
+### M-16 · El Informe del Taller (Informe_Lo_Cañas) entra como fuente del corpus para aumentar la n — 2026-12-20
+- **Disparador:** el usuario pide sumar el "informe del documento de Lo Cañas" (el que tiene las fotos del taller) "para aumentar la n", reconociendo que "no aporta mucho".
+- **Qué se decidió / connotó:**
+  1. **El Informe Final del Taller "Participación e Inclusión Estudiantil" (Lo Cañas, octavo básico, 8 sesiones) entra como fuente del corpus** (fuente=InformeTaller). Es el reporte del dispositivo que originó el corpus de entrevistas de Lo Cañas (el taller de la "voz del estudiantado").
+  2. **Vía de ingreso del texto:** el .docx pesa 85,6 MB (fotos del taller); el conector de Drive no lo descarga (tope 10 MB) y su extracción de texto vuelve vacía. El usuario subió el texto; se materializaron solo las secciones analíticas.
+  3. **Decisión de privacidad:** se OMITE de la materialización y de la matriz la lista de asistencia (nombres de estudiantes menores de edad) y los marcadores de logo/fotos. Solo se codifican objetivos, diseño de sesiones, observaciones y conclusiones.
+  4. **Rinde:** 11 movimientos, fallas:0, mayoría DIRECTO; fuerte en C5 (participación). Aporta varios ecos cruzados valiosos para la cristalización: el discurso "somos equipo" vs la exclusión efectiva de la voz (eco ProfJefe P2 [17:05], mismo octavo), la participación por resultados vs lo lúdico/voluntario (eco Convivencia [12:12]), el espacio de los eximidos (eco ProfJefe [25:50]), la autorregulación espontánea (eco ProfJefe [22:57]) y "hablar en sus palabras" (eco memes/‘en nuestro lenguaje’).
+- **Alternativas consideradas:** dejarlo solo como material visual de respaldo (si fuera solo fotos sin texto) —descartada: el texto analítico existe y aporta; o no incluirlo —descartada por decisión del usuario de aumentar la n.
+- **Reflexión en voz alta:** aunque el usuario lo juzga de bajo aporte, el informe del taller cierra el círculo: es el dispositivo que produjo las voces estudiantiles que las entrevistas adultas interpretan, de modo que suma n y a la vez ancla empíricamente los ecos del corpus.
+- **Estado:** cerrado (decisión de alcance). Hecho: materializado (sin roster) y codificado (11 tramos, fallas:0). 
+- **Enlaces:** salidas/codificacion/informe-taller-locanas.txt; salidas/codificacion/codificacion-Informe-Taller.csv; revisa M-14, M-15
+
 ### M-15 · Las dos notas de campo (cocinerías) entran como fuentes de la matriz, pese a ser texto de segundo orden — 2026-12-19
 - **Disparador:** el usuario pide someter al libro de códigos dos notas de campo de su propia "cocinería" analítica: Nota 01 (Primera cocinería, 16-ago-2025) y Nota 02 (Robustecimiento del proceso, 19-dic-2026). Ante la consulta sobre su estatuto, zanja: "para mí son fuente de la matriz, así déjalos y trátalos como tal".
 - **Qué se decidió / connotó:**
