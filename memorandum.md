@@ -2,6 +2,13 @@
 
 Memoria metacognitiva append-only: decisiones, giros y reflexiones del equipo, en la voz del usuario. Entradas de la más reciente a la más antigua. No se reescriben; una decisión que cambia se registra como entrada nueva que enlaza a la anterior.
 
+### M-11 · El material del equipo (ex Participantes 6 y 7) son notas de campo e informes; P7 = Investigador 1 — 2026-12-20
+- **Disparador:** revisión del usuario tras ver la redacción en el doc in vivo.
+- **Qué se decidió:** en la §Metodología, la "participación" de los antiguos **Participantes 6 y 7 se reencuadra como material propio del equipo** (notas de campo y los dos informes de práctica), no como entrevistas; el Participante 7 que figuraba **es el Investigador 1** (Esteban, relatoría), y el 6, el **Investigador 2** (Ignacio). El corpus queda: **5 entrevistas a adultos (P1-P5) + registro del equipo (I1, I2)**. Se **eliminó una frase redundante** (el análisis narrativo temático suelto, ya cubierto por el procedimiento en dos tiempos).
+- **Reflexión en voz alta:** el usuario pide coherencia interna de la metodología y depurar redundancias; posterga el resto de pendientes (Tabla 1, Figura 1, mapeo P1-P5, comentario Goodson, cursivas) **para cuando esté redactada la sección de Resultados**.
+- **Estado:** cerrado (corrección aplicada en el doc, en calipso); pendientes diferidos.
+- **Enlaces:** revisa M-10, M-09; doc in vivo §Metodología; `propuesta-metodologia-doc-vivo.md`.
+
 ### M-10 · Nicolás fuera del escrito; edades inferidas; asistencia 16,5; contradicción pautada como lente tentativo — 2026-12-20
 - **Disparador:** iteración del usuario sobre la propuesta de metodología (correcciones antes de escribir en el doc).
 - **Qué se decidió:**
