@@ -2,6 +2,19 @@
 
 Memoria metacognitiva append-only: decisiones, giros y reflexiones del equipo, en la voz del usuario. Entradas de la más reciente a la más antigua. No se reescriben; una decisión que cambia se registra como entrada nueva que enlaza a la anterior.
 
+### M-10 · Nicolás fuera del escrito; edades inferidas; asistencia 16,5; contradicción pautada como lente tentativo — 2026-12-20
+- **Disparador:** iteración del usuario sobre la propuesta de metodología (correcciones antes de escribir en el doc).
+- **Qué se decidió:**
+  - **Nicolás queda fuera** de esta propuesta y del escrito final; el equipo en el escrito es I1 (Esteban) e I2 (Ignacio).
+  - Las **edades de los participantes se infieren** (reconstruidas a partir de sus trayectorias; no hay cómo contactarlos), marcadas como aproximadas; las de los investigadores quedan en **X**.
+  - **Asistencia = 16,5 estudiantes por sesión** (cierra la frase truncada de Metodología).
+  - La **contradicción pautada no se enuncia como veredicto** por categoría: se usa como **lente tentativo que abre la tensión** de cada categoría (puede haber ambas caras); se evita sobre-enunciarla.
+  - **Luz verde** para escribir la Metodología en el doc in vivo como edición directa en **calipso**.
+- **Alternativas consideradas:** mantener a Nicolás como autor —descartada por el usuario; dejar la asignación patrón/contradicción firme en la tabla —descartada: no operaba como lectura tentativa que diera luces.
+- **Reflexión en voz alta:** el usuario nota que "enunciar tanto lo de la contradicción pautada no opera como una lectura tentativa que ofrezca luces"; prefiere que el cuadro muestre la tensión, no una etiqueta cerrada. Las edades se asumen reconstruidas, coherente con el carácter retrospectivo del estudio.
+- **Estado:** cerrado; abre la escritura en calipso del doc y, pendiente, confirmar el mapeo P1-P5.
+- **Enlaces:** revisa M-09, M-08, M-07; `propuesta-metodologia-doc-vivo.md`.
+
 ### M-09 · Reglas de etiquetado de participantes y criterios de redacción de la Metodología — 2026-12-19
 - **Disparador:** pedido explícito del usuario ("/pepe-grillo entras con todo"): fijar las etiquetas de participantes para los Resultados y los criterios de redacción al llevar la metodología al doc in vivo.
 - **Qué se decidió / connotó:**
