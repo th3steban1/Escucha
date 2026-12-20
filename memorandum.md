@@ -2,6 +2,18 @@
 
 Memoria metacognitiva append-only: decisiones, giros y reflexiones del equipo, en la voz del usuario. Entradas de la más reciente a la más antigua. No se reescriben; una decisión que cambia se registra como entrada nueva que enlaza a la anterior.
 
+### M-17 · EM1 no es un sexto frame, es una fabricación transversal ligada a la investigación-acción y a la distancia temporal — 2026-12-20
+- **Disparador:** iteración del usuario al revisar la redacción de resultados; pedido explícito ("sí, dale con pepe grillo").
+- **Qué se decidió / connotó:**
+  1. **EM1 (la lucidez / cuestionamiento del propio posicionamiento adulto) deja de tratarse como candidata a sexta categoría y pasa a ser un hallazgo transversal** que opera *sobre* los cinco frames, no junto a ellos. Revierte el encuadre del borrador previo (que lo sostenía como "sexto frame de otro orden").
+  2. **Se lee como una *fabricación* en clave TFA:** distancia pautada entre el *strip* (la práctica, muchas veces normalizadora) y el *primary framework* con que el adulto la re-presenta hoy (lúcido, autocrítico). No acusa de mentira (Pötschulat, 2026).
+  3. **Su condición de aparición es un evento extraordinario:** la participación directa e indirecta en una investigación-acción (el taller y las entrevistas) es lo que vuelve la lucidez una oportunidad de escucha. Por eso satura sobre todo en los materiales del propio equipo investigador (doble rol tallerista-autor), no solo en los adultos entrevistados.
+  4. **La distancia temporal es ingrediente activo:** la lucidez no es dato del instante del taller, sino de su reconstrucción "cocinada" por el equipo en estos dos últimos años. La redacción debe sostener el equilibrio (oportunidad de escucha real vs. escucha que nos llega fabricada por la investigación y el tiempo), sin resolverlo hacia la redención.
+- **Alternativas consideradas:** promover EM1 a sexta categoría EPA (lo que hacía el borrador v2) — descartada porque no es un frame del mismo orden; leerlo como *keying* (patrón compartido) — se prefiere *fabricación* porque conserva el filo crítico (nombrar el adultocentrismo no emancipa).
+- **Reflexión en voz alta:** "no sería un sexto frame a per se, sino una fabricación… es un posicionamiento que un evento extraordinario (la participación en una investigación-acción) permite que aparezca como oportunidad de escucha, y esto afecta al equipo investigador, porque la lejanía en el tiempo también hizo lo suyo; hay que cocinar una redacción orientada al equilibrio entre ambas cosas, y especialmente a lo cocinado en estos dos últimos años". *(Matiz de pepe-grillo, por confirmar: en Goffman estricto la fabricación contiene a un incauto; aquí fabricante e incauto coinciden, así que es una fabricación benigna y reflexiva, con la keyización por re-hacer como hermano conceptual.)*
+- **Estado:** cerrado (decisión de encuadre). Aplicado en la redacción; pendiente versionar el libro de códigos si se formaliza.
+- **Enlaces:** salidas/matriz/redaccion-resultados.md (commit 821fb7d); revisa M-12 (EM1 y keying/fabrication por tramo), M-11 (reflexión-meta del investigador), M-02 (perezhivanie / el sesgo como puerta), M-14 y M-15 (reflexividad del equipo / notas de campo)
+
 ### M-16 · El Informe del Taller (Informe_Lo_Cañas) entra como fuente del corpus para aumentar la n — 2026-12-20
 - **Disparador:** el usuario pide sumar el "informe del documento de Lo Cañas" (el que tiene las fotos del taller) "para aumentar la n", reconociendo que "no aporta mucho".
 - **Qué se decidió / connotó:**
