@@ -1,0 +1,6 @@
+*.mp3
+*.m4a
+*.wav
+
+# Informes pesados: solo se versiona el texto (.md), no los .docx con imágenes
+insumos/informes-practicas/*.docx
