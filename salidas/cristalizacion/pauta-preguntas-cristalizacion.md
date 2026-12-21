@@ -22,7 +22,7 @@
 9. ¿Qué de esa variabilidad es cambio en lo escuchado (la niñez, la escuela, la época) y qué es cambio en nuestra propia escucha del material, la mirada que madura paper a paper? La distinción importa para no confundir el movimiento del objeto con el de nuestra lectura.
 
 ### E. Cómo se escribe la operatoria
-10. Al redactar, ¿cómo mantenemos visible la operatoria de cada frame (el movimiento del *strip* al sentido, lo que la escucha hace y produce) sin obturarla en la etiqueta goffmaniana? Cerrar en el concepto cerraría la descripción densa, que es criterio de rigor; declarar la operación la mantiene abierta.
+10. Al redactar, ¿cómo mostramos lo que la escucha hace en cada situación, con sus gestos concretos y sus efectos, en vez de resumirla en una categoría? Describirla con detalle es lo que le da espesor y rigor al análisis; reducirla a un nombre lo pierde.
 
 ---
 
