@@ -2,6 +2,46 @@
 
 Memoria metacognitiva append-only: decisiones, giros y reflexiones del equipo, en la voz del usuario. Entradas de la más reciente a la más antigua. No se reescriben; una decisión que cambia se registra como entrada nueva que enlaza a la anterior.
 
+### M-11 · Podar el marco teórico con /chacal; la Cartografía se queda — 2026-12-21
+- **Disparador:** pedido explícito del usuario ("podar reflexivamente con base a /chacal") + decisiones sobre la auditoría de poda
+- **Qué se decidió / connotó:** sobre la auditoría /chacal del front-matter teórico se confirman los veredictos salvo uno. Se comprime el apilamiento de citas (1 o 2 fuentes ancladas por afirmación; en especial la autocita de Yáñez-Urbina 2018); se cortan los restos mal anclados de *perezhivanie* "experiencia vivida" en la Cartografía (vive corregido en Metodología, M-02) y la soldadura Goffman-Wertsch (M-02); se reubica Martinic a la Discusión (M-05); se absorbe Gascón-Godoy en Wall; se sueltan Ramírez/Conejeros; se comprime la cita en bloque de Fernández-Enguita; la metáfora del árbol que cae se sostiene. En Resultados (R1) el vocabulario goffmaniano sigue el principio de redacción del libro de códigos (nombrar una vez, operar en castellano): se define *fabricación* en simple para un lector no experto, y se sueltan *collective framework* → "frames de inicio", *keying* → "patrón compartido" y *strip/primary framework* dichos en castellano. La **Cartografía de participación no se corta ni se degrada a párrafo**: se mantiene como sección y solo se dicen más directo las ideas que lo permitan.
+- **Alternativas consideradas:** comprimir/absorber la Cartografía en Marcos (propuesta del chacal, U2) — rechazada por el usuario.
+- **Reflexión en voz alta:** el usuario mantiene la Cartografía porque "esos modelos de participación son una proyección de la escucha, es decir, una contracara"; los lee como el reverso del mismo fenómeno, no como un desvío del objeto. Acepta compresión de redacción ("quizás hay ideas que se pueden decir más directo"), no de estructura. Sobre el vocabulario goffmaniano pide redactar con sentido "para que incluso un inexperto en Goffman lo entienda", sin abusar del gesto "no X, sino Y", y citando a Pötschulat (2026) como paráfrasis de lo que propone, no como traducción de la página.
+- **Estado:** cerrado (veredictos); abre la edición en calipso de las unidades confirmadas (pendiente ok a M1/M2/R2 de la pasada 2).
+- **Enlaces:** `auditoria-poda-chacal-01-marco-teorico.md`; `auditoria-poda-chacal-02-metodologia-resultados.md`; /chacal (skill); revisa M-01, M-02, M-05, M-08
+
+### M-10 · Ajustes del escrito final: fuera Nicolás, edades inferidas, asistencia 16,5, contradicción pautada como lente tentativo — 2026-12-20
+- **Disparador:** indicaciones del usuario recogidas en la propuesta de metodología (doc in vivo)
+- **Qué se decidió / connotó:** Nicolás queda fuera del escrito final; las edades de los participantes son inferidas y marcadas (no hay cómo contactarlos); la asistencia se consigna en 16,5 estudiantes por sesión; la *contradicción pautada* deja de enunciarse como veredicto y pasa a ser un lente tentativo que abre la tensión de cada categoría, no una etiqueta cerrada (la asignación firme se dirime en la reunión de cristalización).
+- **Alternativas consideradas:** —
+- **Reflexión en voz alta:** *(reconstruida por pepe-grillo desde `propuesta-metodologia-doc-vivo.md`; por confirmar)*
+- **Estado:** cerrado · fecha aproximada, por confirmar
+- **Enlaces:** `propuesta-metodologia-doc-vivo.md`; revisa M-02
+
+### M-09 · Reglas de etiquetado y anonimato de los participantes — 2026-12-20
+- **Disparador:** definición de las reglas que rigen los Resultados (propuesta de metodología)
+- **Qué se decidió / connotó:** cada persona se nombra con un código y la función se da en la primera mención, luego el código (P1-P5 para la escuela; I1-I2 para el equipo); las edades de los investigadores van en X; las de los participantes son inferidas. Pendiente: confirmar el mapeo P1-P5 ↔ función para que calce con la ponencia EPA.
+- **Alternativas consideradas:** —
+- **Reflexión en voz alta:** *(reconstruida por pepe-grillo desde `propuesta-metodologia-doc-vivo.md` §1; por confirmar)*
+- **Estado:** cerrado · fecha aproximada, por confirmar
+- **Enlaces:** `propuesta-metodologia-doc-vivo.md` §1
+
+### M-08 · Dos tiempos, captura de segundo orden, marcapasos micro↔macro y parsimonia de autores — 2026-12-19
+- **Disparador:** reconstrucción del procedimiento en el libro de códigos v2
+- **Qué se decidió / connotó:** ordenar el análisis en dos tiempos (primer tiempo inductivo, que pregunta si el marco articula u obtura la escucha; segundo tiempo, que relee el encuadre sin dato nuevo y dirime patrón compartido / contradicción pautada, como *captura de segundo orden*); leer cada capa del material contra su período socio-político (Goodson: refracción *story/history*); y limitar el aparato a tres marcos (Goffman por el cedazo de Pötschulat; Goodson; Ellingson 2009 / Tracy 2010), con Burke de trasfondo y sin desarrollar.
+- **Alternativas consideradas:** desarrollar a Burke (la escucha como acción puesta en escena) — descartado por lejano para esta propuesta.
+- **Reflexión en voz alta:** *(reconstruida por pepe-grillo desde `libro-codificacion-v2-reconstruido.md`; por confirmar)*
+- **Estado:** cerrado (borrador v2, a validar con Ignacio) · fecha aproximada, por confirmar
+- **Enlaces:** `libro-codificacion-v2-reconstruido.md`; revisa M-07, M-03, M-06
+
+### M-07 · El análisis es un tejido de dos lecturas: Riessman × Goffman (vía Pötschulat) — 2026-12-19
+- **Disparador:** reconstrucción del procedimiento en el libro de códigos v2
+- **Qué se decidió / connotó:** el análisis no es temático-narrativo a secas, sino un tejido de dos lecturas: una primera de foco narrativo (Riessman, 2008), que levanta inductivamente las cinco categorías, y una relectura de encuadres (Goffman por el cedazo del *Transcript Frame Analysis* de Pötschulat, 2026), que pregunta qué hace ese decir al poner en escena la escucha. El puente entre ambas lecturas es una adaptación propia del equipo, no una propuesta de Pötschulat.
+- **Alternativas consideradas:** quedarse solo en la lectura temática-narrativa — descartado: deja la tensión en un plano descriptivo.
+- **Reflexión en voz alta:** *(reconstruida por pepe-grillo desde `libro-codificacion-v2-reconstruido.md`; por confirmar)*
+- **Estado:** cerrado (borrador v2, a validar con Ignacio) · fecha aproximada, por confirmar
+- **Enlaces:** `libro-codificacion-v2-reconstruido.md`; revisa M-01, M-02
+
 ### M-06 · La cristalización es el fondo metodológico, no un adorno — 2026-12-14
 - **Disparador:** iteración del usuario tras el cierre del Lote 2 (a propósito de que Yáñez et al. 2025 y Jiménez & Valdés 2022 resolvían su rigor por triangulación)
 - **Qué se decidió:** confirmar y profundizar M-03 — en este estudio **la cristalización es mucho más importante que la triangulación**. No es una preferencia de estilo: es lo que sostiene el escrito.
