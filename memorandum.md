@@ -28,7 +28,7 @@ Memoria metacognitiva append-only: decisiones, giros y reflexiones del equipo, e
 
 ### M-08 · Dos tiempos, captura de segundo orden, marcapasos micro↔macro y parsimonia de autores — 2026-12-19
 - **Disparador:** reconstrucción del procedimiento en el libro de códigos v2
-- **Qué se decidió / connotó:** ordenar el análisis en dos tiempos (primer tiempo inductivo, que pregunta si el marco articula u obtura la escucha; segundo tiempo, que relee el encuadre sin dato nuevo y dirime patrón compartido / contradicción pautada, como *captura de segundo orden*); leer cada capa del material contra su período socio-político (Goodson: refracción *story/history*); y limitar el aparato a tres marcos (Goffman por el cedazo de Pötschulat; Goodson; Ellingson 2009 / Tracy 2010), con Burke de trasfondo y sin desarrollar.
+- **Qué se decidió / connotó:** ordenar el análisis en dos tiempos (primer tiempo inductivo, que pregunta si el marco articula u obtura la escucha; segundo tiempo, que relee el encuadre sin dato nuevo y dirime patrón compartido / contradicción pautada, como *captura de segundo orden*); leer cada capa del material contra su período socio-político (Goodson: refracción *story/history*); y limitar el aparato a tres marcos (Goffman por el cedazo de Pötschulat; Goodson; Ellingson 2009 / Tracy 2021, traducción española del artículo de 2010), con Burke de trasfondo y sin desarrollar.
 - **Alternativas consideradas:** desarrollar a Burke (la escucha como acción puesta en escena) — descartado por lejano para esta propuesta.
 - **Reflexión en voz alta:** *(reconstruida por pepe-grillo desde `libro-codificacion-v2-reconstruido.md`; por confirmar)*
 - **Estado:** cerrado (borrador v2, a validar con Ignacio) · fecha aproximada, por confirmar
