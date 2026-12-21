@@ -1,6 +1,6 @@
 # Pauta de preguntas para la cristalización con Ignacio
 
-*Doce preguntas de alto rendimiento, repartidas en las cinco dimensiones de interés, para cerrar las temáticas que levantó el análisis goffmaniano (Frame 1, 250 tramos, 9 fuentes). Pensadas como disparadores de conversación, no como cuestionario. Cada una cierra una decisión; la referencia entre paréntesis remite a la hoja «Filtros» o al memorándum.*
+*Diez preguntas de alto rendimiento, repartidas en las dimensiones de interés, para cerrar las temáticas que levantó el análisis goffmaniano (Frame 1, 250 tramos, 9 fuentes). Pensadas como disparadores de conversación, no como cuestionario. Antes que obturar la lectura en el concepto (keying, fabricación), buscan desplegar la operatoria, para no perder la descripción densa, que es criterio de rigor. La referencia entre paréntesis remite a la hoja «Filtros» o al memorándum.*
 
 ---
 
@@ -12,19 +12,17 @@
 3. C3 es el menos saturado (26 tramos) y aparece como fondo de los demás. ¿Su baja saturación es ausencia (no es tema para estos adultos) o naturalización (es tan estructural que no se nombra)?
 4. C4 es el frame más interpretado del corpus (59 % de inferencia, ninguna confianza Alta salvo cinco). ¿Dónde trazamos el límite entre la voz adulta y nuestro encuadre para no sobre-atribuir identidad al relato mediado?
 
-### C. Los elementos de mayor variabilidad
-5. EM1, la escucha que se escucha a sí misma: ¿lo cerramos como fabricación transversal, benigna y reflexiva, y no como *keying* por re-hacer (M-17)? ¿Dónde ponemos el freno para que no se lea como redención?
-6. La escucha-vigilancia, que cuida y controla a la vez (*«se sienten controlados, no a la deriva»*): ¿la promovemos a código emergente propio o la dejamos como la cara de control de C1 (M-09)?
-7. C2 se lee como *keying*, pero su contracara (la escucha subvalorada por edad, C2c) tiene un solo tramo. ¿Es un hallazgo robusto o miramos poco su reverso, y conviene una pasada focalizada?
-8. Los casos divergentes son casi siempre adultos que nombran y revierten su propio marco, y los mixtos no se dejan reducir a una cara. ¿Esa tríada convergente/divergente/mixto sirve como forma de reportar la variabilidad, o la aplana?
+### C. La operatoria de los frames más variables
+5. La escucha que se escucha a sí misma: en vez de preguntar si es *fabricación* o *keying*, ¿cómo describimos su operatoria? Qué hace el adulto cuando vuelve el marco sobre sí mismo (reconoce su lugar, lo revierte, re-encuadra su práctica anterior), qué produce ese movimiento, y cómo lo rendimos con densidad de modo que quede visible que la lucidez convive con la tutela y no se lea como redención (M-17).
+6. La escucha que cuida y controla a la vez (*«hago seguimiento, y ahí ellos se sienten de algún modo que están siendo controlados, no se sienten así a la deriva»*): ¿cómo opera esa doble función en la práctica, y ese cuidado que vigila amerita un nombre propio o es una cara de C1 (M-09)?
+7. La escucha que leemos como recíproca: ¿cómo opera realmente? El adulto baja de la «mirada superior», se abre y recibe; qué condiciones la hacen circular y cuáles la cierran (la barrera etaria, con la contracara C2c en un solo tramo). La pregunta no es si es *keying*, sino cómo describimos densamente esa circulación y su reverso.
 
 ### D. La variabilidad en el tiempo
-9. Hay tres capas temporales: el antes/ahora narrado por los adultos, la distancia de dos años entre el taller y el análisis, y el cambio epocal. ¿En cuáles podemos afirmar variabilidad y en cuáles solo constatar que se relata como tal?
-10. La distancia de dos años entre el taller y hoy: ¿es un sesgo que controlar o un dato que analizar (M-17 sostiene lo segundo, el tiempo como ingrediente del método)?
+8. La profundidad temporal relevante no es el intervalo entre el taller y este análisis, sino el sedimento de toda la trayectoria analítica (cerca de cuatro o cinco papers a lo largo de años, con el rezago editorial de las revistas) sobre el mismo material. ¿Cómo leemos la escucha a la luz de ese proceso acumulado más los cambios epocales?
+9. ¿Qué de esa variabilidad es cambio en lo escuchado (la niñez, la escuela, la época) y qué es cambio en nuestra propia escucha del material, la mirada que madura paper a paper? La distinción importa para no confundir el movimiento del objeto con el de nuestra lectura.
 
-### E. Cierre y arquitectura
-11. ¿Cerramos la asignación *keying/fabrication* por categoría (hoy tentativa: C2 *keying*, el resto *fabrication*) o dejamos abierto que varias categorías tienen ambas caras?
-12. ¿La History y lo socioetario entran como una dimensión que cruza los cinco frames, o como un apartado propio de la Discusión? ¿Qué de todo esto es hallazgo afirmable y qué queda como límite y agenda futura?
+### E. Cómo se escribe la operatoria
+10. Al redactar, ¿cómo mantenemos visible la operatoria de cada frame (el movimiento del *strip* al sentido, lo que la escucha hace y produce) sin obturarla en la etiqueta goffmaniana? Cerrar en el concepto cerraría la descripción densa, que es criterio de rigor; declarar la operación la mantiene abierta.
 
 ---
 
